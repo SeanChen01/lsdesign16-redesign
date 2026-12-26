@@ -1,0 +1,48 @@
+*
+  box-sizing: border-box
+html
+  scroll-behavior: smooth
+  scroll-padding-top: 110px
+body
+  margin: 0
+  background: var(--paper)
+  color: var(--ink)
+  font-family: var(--sans)
+  font-weight: 400
+  -webkit-font-smoothing: antialiased
+body.menu-open
+  overflow: hidden
+a
+  color: inherit
+  text-decoration: none
+button,input,textarea,select
+  font: inherit
+button
+  cursor: pointer
+button,a
+  -webkit-tap-highlight-color: transparent
+button
+  color: inherit
+img
+  display: block
+  width: 100%
+  object-fit: cover
+h1,h2,h3,p
+  margin: 0
+button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible
+  outline: 2px solid #a7794d
+  outline-offset: 5px
+.skip
+  position: fixed
+  top: -100px
+  left: 20px
+  background: white
+  padding: 15px
+  z-index: 100
+.skip:focus
+  top: 10px
+.eyebrow
+  font-size: 10px
+  letter-spacing: 2.1px
+  font-weight: 500
+  line-height: 1.7

@@ -1,0 +1,97 @@
+.hero
+  height: min(810px,calc(100svh - 108px))
+  min-height: 570px
+  position: relative
+  color: white
+  background: #6d6a5f
+  margin: 0 24px
+.hero-swiper,.hero .swiper-slide
+  height: 100%
+  width: 100%
+.hero .swiper-slide img
+  height: 100%
+  object-position: center
+.hero-shade
+  position: absolute
+  inset: 0
+  background: linear-gradient(90deg,rgba(17,23,18,.39),transparent 85%),linear-gradient(0deg,rgba(10,18,12,.32),transparent 40%)
+  z-index: 1
+  pointer-events: none
+.hero-copy
+  position: absolute
+  top: 24%
+  left: 7%
+  z-index: 2
+  pointer-events: none
+.hero-copy a
+  pointer-events: auto
+.hero h1
+  font-family: var(--serif)
+  font-size: clamp(48px,5.2vw,78px)
+  line-height: 1.5
+  letter-spacing: 9px
+  font-weight: 400
+  margin: 24px 0 20px
+.hero-sub
+  font-size: 13px
+  letter-spacing: 3px
+  line-height: 2
+.light-link
+  display: inline-flex
+  align-items: center
+  gap: 60px
+  font-size: 11px
+  letter-spacing: 2px
+  border-bottom: 1px solid #ffffff80
+  margin-top: 36px
+  padding-bottom: 13px
+.light-link span
+  font-size: 22px
+.hero-bottom
+  position: absolute
+  bottom: 38px
+  left: 7%
+  right: 4%
+  z-index: 3
+  display: flex
+  align-items: center
+  justify-content: space-between
+.scroll-link
+  font-size: 8px
+  letter-spacing: 2px
+  display: flex
+  align-items: center
+  gap: 16px
+.scroll-line
+  width: 42px
+  height: 1px
+  background: #ffffff9c
+.slide-controls
+  display: flex
+  align-items: center
+  gap: 12px
+.hero-pagination
+  font-size: 11px
+  letter-spacing: 3px
+  width: 75px
+  text-align: left
+.swiper-pagination-total
+  opacity: .5
+.slide-controls button
+  border: 1px solid #ffffff70
+  background: transparent
+  color: white
+  border-radius: 50%
+  height: 40px
+  width: 40px
+  font-size: 18px
+.slide-controls button:hover
+  background: #ffffff25
+.hero-side
+  position: absolute
+  right: 25px
+  top: 30%
+  z-index: 2
+  writing-mode: vertical-rl
+  font-size: 8px
+  letter-spacing: 2px
