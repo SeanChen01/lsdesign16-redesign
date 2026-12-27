@@ -6,8 +6,8 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "css": "sass sass/styles.sass styles.css --style=expanded --no-source-map",
-    "css:watch": "sass --watch sass/styles.sass:styles.css --style=expanded --no-source-map",
+    "css": "sass src/sass/styles.sass assets/css/styles.css --style=expanded --no-source-map",
+    "css:watch": "sass --watch src/sass/styles.sass:assets/css/styles.css --style=expanded --no-source-map",
     "preview": "python3 -m http.server 8080"
   }
 }

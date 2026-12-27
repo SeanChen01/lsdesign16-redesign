@@ -11,127 +11,133 @@
       "location": "台北市信義區",
       "area": "26坪",
       "cover": {
-        "src": "assets/projects/original-01/01.jpg",
+        "src": "assets/images/projects/original-01/01.jpg",
         "alt": "信義 C.W Residence — 空間照片 01",
         "source": "https://static.wixstatic.com/media/d8b0f9_a47c8e4d849a4ea6a7d78ad842c20d84~mv2.jpg"
       },
       "images": [
         {
-          "src": "assets/projects/original-01/01.jpg",
+          "src": "assets/images/projects/original-01/01.jpg",
           "alt": "信義 C.W Residence — 空間照片 01",
           "source": "https://static.wixstatic.com/media/d8b0f9_a47c8e4d849a4ea6a7d78ad842c20d84~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-01/02.jpg",
+          "src": "assets/images/projects/original-01/02.jpg",
           "alt": "信義 C.W Residence — 空間照片 02",
           "source": "https://static.wixstatic.com/media/d8b0f9_557a2842eb0147308891bb7a65696828~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-01/03.jpg",
+          "src": "assets/images/projects/original-01/03.jpg",
           "alt": "信義 C.W Residence — 空間照片 03",
           "source": "https://static.wixstatic.com/media/d8b0f9_eacc05827b3d4d65b3d1ab823678d8a7~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-01/04.jpg",
+          "src": "assets/images/projects/original-01/04.jpg",
           "alt": "信義 C.W Residence — 空間照片 04",
           "source": "https://static.wixstatic.com/media/d8b0f9_3ce29853cee143d592e9008db91729a2~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-01/05.jpg",
+          "src": "assets/images/projects/original-01/05.jpg",
           "alt": "信義 C.W Residence — 空間照片 05",
           "source": "https://static.wixstatic.com/media/d8b0f9_aa936f9180bf4f13a44bdc8529d9284d~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-01/06.jpg",
+          "src": "assets/images/projects/original-01/06.jpg",
           "alt": "信義 C.W Residence — 空間照片 06",
           "source": "https://static.wixstatic.com/media/d8b0f9_49a31916225f4fcf8df51a5f5ca2e857~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-01/07.jpg",
+          "src": "assets/images/projects/original-01/07.jpg",
           "alt": "信義 C.W Residence — 空間照片 07",
           "source": "https://static.wixstatic.com/media/d8b0f9_48578eae8b554a078e14dff3d2aa39a4~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-01/08.jpg",
+          "src": "assets/images/projects/original-01/08.jpg",
           "alt": "信義 C.W Residence — 空間照片 08",
           "source": "https://static.wixstatic.com/media/d8b0f9_b7b00bd0820542d9a22e5b7f1c8911dc~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-01/09.jpg",
+          "src": "assets/images/projects/original-01/09.jpg",
           "alt": "信義 C.W Residence — 空間照片 09",
           "source": "https://static.wixstatic.com/media/d8b0f9_29b7b2aec95e40768d58ac4f32bd8553~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-01/10.jpg",
+          "src": "assets/images/projects/original-01/10.jpg",
           "alt": "信義 C.W Residence — 空間照片 10",
           "source": "https://static.wixstatic.com/media/d8b0f9_7a3a4b03d4fa4b668e592494bc85913a~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-01/11.jpg",
+          "src": "assets/images/projects/original-01/11.jpg",
           "alt": "信義 C.W Residence — 空間照片 11",
           "source": "https://static.wixstatic.com/media/d8b0f9_58dc709d4d1541eb9030f968dfa72099~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-01/12.jpg",
+          "src": "assets/images/projects/original-01/12.jpg",
           "alt": "信義 C.W Residence — 空間照片 12",
           "source": "https://static.wixstatic.com/media/d8b0f9_2ab07f9460bc4260b8ea975d58a8eba4~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-01/13.jpg",
+          "src": "assets/images/projects/original-01/13.jpg",
           "alt": "信義 C.W Residence — 空間照片 13",
           "source": "https://static.wixstatic.com/media/d8b0f9_c22f0d2bbd504fbeb1320bb1a0810983~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-01/14.jpg",
+          "src": "assets/images/projects/original-01/14.jpg",
           "alt": "信義 C.W Residence — 空間照片 14",
           "source": "https://static.wixstatic.com/media/d8b0f9_56540ac5b8df4167b687d807320ca19c~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-01/15.jpg",
+          "src": "assets/images/projects/original-01/15.jpg",
           "alt": "信義 C.W Residence — 空間照片 15",
           "source": "https://static.wixstatic.com/media/d8b0f9_81d10d7c11db4a27856dec9cc1d98dac~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-01/16.jpg",
+          "src": "assets/images/projects/original-01/16.jpg",
           "alt": "信義 C.W Residence — 空間照片 16",
           "source": "https://static.wixstatic.com/media/d8b0f9_89fc203d877b4d45a27b49e18413eb10~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-01/17.jpg",
+          "src": "assets/images/projects/original-01/17.jpg",
           "alt": "信義 C.W Residence — 空間照片 17",
           "source": "https://static.wixstatic.com/media/d8b0f9_5d8170b37e7f452d99cc2634a55e8e6e~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-01/18.jpg",
+          "src": "assets/images/projects/original-01/18.jpg",
           "alt": "信義 C.W Residence — 空間照片 18",
           "source": "https://static.wixstatic.com/media/d8b0f9_3561f4436fd4441f8a0e93984fb3f034~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-01/19.jpg",
+          "src": "assets/images/projects/original-01/19.jpg",
           "alt": "信義 C.W Residence — 空間照片 19",
           "source": "https://static.wixstatic.com/media/d8b0f9_66c4e73e17624ed9939e4d853df630f6~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-01/20.jpg",
+          "src": "assets/images/projects/original-01/20.jpg",
           "alt": "信義 C.W Residence — 空間照片 20",
           "source": "https://static.wixstatic.com/media/d8b0f9_97e1b4d1d50b4b43851fa3a891e66bbc~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-01/21.jpg",
+          "src": "assets/images/projects/original-01/21.jpg",
           "alt": "信義 C.W Residence — 空間照片 21",
           "source": "https://static.wixstatic.com/media/d8b0f9_132923ece90040caaed4e1536121e93a~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-01/22.jpg",
+          "src": "assets/images/projects/original-01/22.jpg",
           "alt": "信義 C.W Residence — 空間照片 22",
           "source": "https://static.wixstatic.com/media/d8b0f9_e6d64c7beaea4ec4a6a1029e24548c3f~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-01/23.jpg",
+          "src": "assets/images/projects/original-01/23.jpg",
           "alt": "信義 C.W Residence — 空間照片 23",
           "source": "https://static.wixstatic.com/media/d8b0f9_e8ad904f0ff547a499a07edd39b58eb6~mv2.jpg"
         }
-      ]
+      ],
+      "article": [
+        "這間信義區住宅以退休夫妻的起居需求為規劃起點，將收納整合進木作牆面，讓客餐廚保持連通。可移動的家具與滑門客房，讓接待親友和日常使用能靈活轉換。",
+        "淺色地板與暖白牆面承接窗外光線，深淺木色則形成空間層次，在清楚的配置中保留調整生活的餘地。"
+      ],
+      "articleTitle": "設計理念摘要",
+      "articleKind": "summary"
     },
     {
       "id": "original-02",
@@ -144,92 +150,98 @@
       "location": "中山區，台北市",
       "area": "23坪",
       "cover": {
-        "src": "assets/projects/original-02/01.jpg",
+        "src": "assets/images/projects/original-02/01.jpg",
         "alt": "臨沂 C 宅 — 空間照片 01",
         "source": "https://static.wixstatic.com/media/d8b0f9_37d0900002cf4c8c9e65a88ba9559ffb~mv2.jpg"
       },
       "images": [
         {
-          "src": "assets/projects/original-02/01.jpg",
+          "src": "assets/images/projects/original-02/01.jpg",
           "alt": "臨沂 C 宅 — 空間照片 01",
           "source": "https://static.wixstatic.com/media/d8b0f9_37d0900002cf4c8c9e65a88ba9559ffb~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-02/02.jpg",
+          "src": "assets/images/projects/original-02/02.jpg",
           "alt": "臨沂 C 宅 — 空間照片 02",
           "source": "https://static.wixstatic.com/media/d8b0f9_136f2aba705549c49a9e3a18236a7a36~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-02/03.jpg",
+          "src": "assets/images/projects/original-02/03.jpg",
           "alt": "臨沂 C 宅 — 空間照片 03",
           "source": "https://static.wixstatic.com/media/d8b0f9_90b4997a692e4ac2b9bdb80ef6d7ef0d~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-02/04.jpg",
+          "src": "assets/images/projects/original-02/04.jpg",
           "alt": "臨沂 C 宅 — 空間照片 04",
           "source": "https://static.wixstatic.com/media/d8b0f9_a2dac3fd3fa7481da9a8935050e6a089~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-02/05.jpg",
+          "src": "assets/images/projects/original-02/05.jpg",
           "alt": "臨沂 C 宅 — 空間照片 05",
           "source": "https://static.wixstatic.com/media/d8b0f9_4ae7a917c6394e61b9969d3675678d3a~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-02/06.jpg",
+          "src": "assets/images/projects/original-02/06.jpg",
           "alt": "臨沂 C 宅 — 空間照片 06",
           "source": "https://static.wixstatic.com/media/d8b0f9_7010003153bc4536a49c300822a48b0d~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-02/07.jpg",
+          "src": "assets/images/projects/original-02/07.jpg",
           "alt": "臨沂 C 宅 — 空間照片 07",
           "source": "https://static.wixstatic.com/media/d8b0f9_792807a85dfe4ee0a32aca4c1d5c8194~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-02/08.jpg",
+          "src": "assets/images/projects/original-02/08.jpg",
           "alt": "臨沂 C 宅 — 空間照片 08",
           "source": "https://static.wixstatic.com/media/d8b0f9_6b563e64d3124135a01303e1c82238a2~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-02/09.jpg",
+          "src": "assets/images/projects/original-02/09.jpg",
           "alt": "臨沂 C 宅 — 空間照片 09",
           "source": "https://static.wixstatic.com/media/d8b0f9_263b2f220b374ffab53b96be7de18973~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-02/10.jpg",
+          "src": "assets/images/projects/original-02/10.jpg",
           "alt": "臨沂 C 宅 — 空間照片 10",
           "source": "https://static.wixstatic.com/media/d8b0f9_431bec0ed0084992b2123f64f3284deb~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-02/11.jpg",
+          "src": "assets/images/projects/original-02/11.jpg",
           "alt": "臨沂 C 宅 — 空間照片 11",
           "source": "https://static.wixstatic.com/media/d8b0f9_d879a4fdcd99405a86e5e250b903fea0~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-02/12.jpg",
+          "src": "assets/images/projects/original-02/12.jpg",
           "alt": "臨沂 C 宅 — 空間照片 12",
           "source": "https://static.wixstatic.com/media/d8b0f9_c21a1e985b3549a385c11c4f38b38126~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-02/13.jpg",
+          "src": "assets/images/projects/original-02/13.jpg",
           "alt": "臨沂 C 宅 — 空間照片 13",
           "source": "https://static.wixstatic.com/media/d8b0f9_99c5cca925364570a7c3b9f3c54b1944~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-02/14.jpg",
+          "src": "assets/images/projects/original-02/14.jpg",
           "alt": "臨沂 C 宅 — 空間照片 14",
           "source": "https://static.wixstatic.com/media/d8b0f9_377ab9e8a1eb40408627d1b78be5a5ba~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-02/15.jpg",
+          "src": "assets/images/projects/original-02/15.jpg",
           "alt": "臨沂 C 宅 — 空間照片 15",
           "source": "https://static.wixstatic.com/media/d8b0f9_788bb13610ae41f3b2a0547148d7acae~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-02/16.jpg",
+          "src": "assets/images/projects/original-02/16.jpg",
           "alt": "臨沂 C 宅 — 空間照片 16",
           "source": "https://static.wixstatic.com/media/d8b0f9_bde249d9df954125a6037c8dcdc56a2c~mv2.jpg"
         }
-      ]
+      ],
+      "article": [
+        "面對老公寓的狹長格局、低天花與複雜樑柱，設計藉由開放廚房、局部調整隔間及弧形餐廳牆，改善空間的連續性。",
+        "廊道以退縮門片、壁龕及透光門引入另一側的採光，讓烹飪、觀影與相處成為這個家的生活重心。"
+      ],
+      "articleTitle": "設計理念摘要",
+      "articleKind": "summary"
     },
     {
       "id": "original-03",
@@ -242,127 +254,136 @@
       "location": "林口，桃園",
       "area": "26坪",
       "cover": {
-        "src": "assets/projects/original-03/01.jpg",
+        "src": "assets/images/projects/original-03/01.jpg",
         "alt": "林口SH宅 — 空間照片 01",
         "source": "https://static.wixstatic.com/media/d8b0f9_491317a9f79b4ae99ee1aa5475cb4247~mv2.jpg"
       },
       "images": [
         {
-          "src": "assets/projects/original-03/01.jpg",
+          "src": "assets/images/projects/original-03/01.jpg",
           "alt": "林口SH宅 — 空間照片 01",
           "source": "https://static.wixstatic.com/media/d8b0f9_491317a9f79b4ae99ee1aa5475cb4247~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-03/02.jpg",
+          "src": "assets/images/projects/original-03/02.jpg",
           "alt": "林口SH宅 — 空間照片 02",
           "source": "https://static.wixstatic.com/media/d8b0f9_564295f145e94ccabb34989a546bfa73~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-03/03.jpg",
+          "src": "assets/images/projects/original-03/03.jpg",
           "alt": "林口SH宅 — 空間照片 03",
           "source": "https://static.wixstatic.com/media/d8b0f9_20c1826d973348a6b5bc27839f5f85f3~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-03/04.jpg",
+          "src": "assets/images/projects/original-03/04.jpg",
           "alt": "林口SH宅 — 空間照片 04",
           "source": "https://static.wixstatic.com/media/d8b0f9_44e0bdd0dce3473ebec78f0fc4911e5e~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-03/05.jpg",
+          "src": "assets/images/projects/original-03/05.jpg",
           "alt": "林口SH宅 — 空間照片 05",
           "source": "https://static.wixstatic.com/media/d8b0f9_51ad4a4f28fe4bb4bf2b713336906dd2~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-03/06.jpg",
+          "src": "assets/images/projects/original-03/06.jpg",
           "alt": "林口SH宅 — 空間照片 06",
           "source": "https://static.wixstatic.com/media/d8b0f9_e90b162a5c694a0a985c18d0598bb787~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-03/07.jpg",
+          "src": "assets/images/projects/original-03/07.jpg",
           "alt": "林口SH宅 — 空間照片 07",
           "source": "https://static.wixstatic.com/media/d8b0f9_dec04a23f05447aab0cb0cf4028ad569~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-03/08.jpg",
+          "src": "assets/images/projects/original-03/08.jpg",
           "alt": "林口SH宅 — 空間照片 08",
           "source": "https://static.wixstatic.com/media/d8b0f9_013f9985845f4b1ab699b37175e0fc07~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-03/09.png",
+          "src": "assets/images/projects/original-03/09.png",
           "alt": "林口SH宅 — 空間照片 09",
           "source": "https://static.wixstatic.com/media/d8b0f9_d3167f67914d408aa6ae4bad5ca77fd2~mv2.png"
         },
         {
-          "src": "assets/projects/original-03/10.jpg",
+          "src": "assets/images/projects/original-03/10.jpg",
           "alt": "林口SH宅 — 空間照片 10",
           "source": "https://static.wixstatic.com/media/d8b0f9_f57ff18d1b874d4997f63327acfcd1ee~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-03/11.jpg",
+          "src": "assets/images/projects/original-03/11.jpg",
           "alt": "林口SH宅 — 空間照片 11",
           "source": "https://static.wixstatic.com/media/d8b0f9_8fd4ca039ce74748b01665556019e77d~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-03/12.jpg",
+          "src": "assets/images/projects/original-03/12.jpg",
           "alt": "林口SH宅 — 空間照片 12",
           "source": "https://static.wixstatic.com/media/d8b0f9_206a9992d8e0494b89fffe1ddd3cd6a4~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-03/13.jpg",
+          "src": "assets/images/projects/original-03/13.jpg",
           "alt": "林口SH宅 — 空間照片 13",
           "source": "https://static.wixstatic.com/media/d8b0f9_75038e4d42e341e69e93a93d59e705b3~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-03/14.jpg",
+          "src": "assets/images/projects/original-03/14.jpg",
           "alt": "林口SH宅 — 空間照片 14",
           "source": "https://static.wixstatic.com/media/d8b0f9_077c25a4dbb34d078197d35f87aa0a72~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-03/15.jpg",
+          "src": "assets/images/projects/original-03/15.jpg",
           "alt": "林口SH宅 — 空間照片 15",
           "source": "https://static.wixstatic.com/media/d8b0f9_7d9c744a456a401fa8e8003c85575e8d~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-03/16.jpg",
+          "src": "assets/images/projects/original-03/16.jpg",
           "alt": "林口SH宅 — 空間照片 16",
           "source": "https://static.wixstatic.com/media/d8b0f9_b1daafa7ddd149d8b609aba6f74eae32~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-03/17.jpg",
+          "src": "assets/images/projects/original-03/17.jpg",
           "alt": "林口SH宅 — 空間照片 17",
           "source": "https://static.wixstatic.com/media/d8b0f9_275ef903fe934a4f8932e58671a79e8d~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-03/18.jpg",
+          "src": "assets/images/projects/original-03/18.jpg",
           "alt": "林口SH宅 — 空間照片 18",
           "source": "https://static.wixstatic.com/media/d8b0f9_588493d32d0d4d38a9e55867d5a69956~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-03/19.jpg",
+          "src": "assets/images/projects/original-03/19.jpg",
           "alt": "林口SH宅 — 空間照片 19",
           "source": "https://static.wixstatic.com/media/d8b0f9_6b4fb180a83d432eb18fdbc4c1519a08~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-03/20.jpg",
+          "src": "assets/images/projects/original-03/20.jpg",
           "alt": "林口SH宅 — 空間照片 20",
           "source": "https://static.wixstatic.com/media/d8b0f9_d21a5b2a7d6c4f3999e1c3753d1f4c59~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-03/21.jpg",
+          "src": "assets/images/projects/original-03/21.jpg",
           "alt": "林口SH宅 — 空間照片 21",
           "source": "https://static.wixstatic.com/media/d8b0f9_9ddfadb5ed7a49c9b35c943bba59039e~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-03/22.jpg",
+          "src": "assets/images/projects/original-03/22.jpg",
           "alt": "林口SH宅 — 空間照片 22",
           "source": "https://static.wixstatic.com/media/d8b0f9_16bcb28af1b44fe49d1d7f9057aaacba~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-03/23.jpg",
+          "src": "assets/images/projects/original-03/23.jpg",
           "alt": "林口SH宅 — 空間照片 23",
           "source": "https://static.wixstatic.com/media/d8b0f9_407eff0dff664247ac51ad99e2a9d448~mv2.jpg"
         }
-      ]
+      ],
+      "article": [
+        "設計並非消除空間原有的限制，而是重新梳理其關係，使既有條件成為空間語彙的一部分。",
+        "本案依循居者的烹飪習慣，保留原有封閉式廚房，並藉由入口位置的調整，重新建立入室後的視覺秩序，使完整的餐廳主牆取代原先較為零碎的門片配置。餐廳上方的天花格柵則將原有低矮樑體納入連續的結構線條，在保留空間高度的同時，賦予廊道富有節奏與層次的空間表情，將原有的結構限制轉化為具有建築性的空間特徵。",
+        "深色木質量體由餐廳主牆延續至客廳，建立公領域一致的視覺基調。電視收納櫃以懸浮形式配置，透過量體與天花、壁面及地坪之間的留白，調節深色材質本身的厚重感。暖灰色的特殊塗料則作為空間底色，細膩的鏝抹肌理隨自然光線呈現不同層次，使深淺色階在鮮明的對比中維持和諧。",
+        "進入私領域，主臥延續公領域沉穩的木質色調，以垂直分割的木質立面建立安定而內斂的空間比例。局部留白與臨窗配置，引入自然光線，平衡深色材質所形成的包覆感。另一間臥室則轉以淺色木質為主，在相同的設計語彙下，呈現更為明亮、輕盈的居住氛圍。",
+        "整體空間不刻意追求淺色所帶來的開闊感，而是透過材質濃淡、量體虛實與光影變化的相互調節，在沉穩與輕盈之間建立平衡，使住宅保有鮮明的空間個性，亦能容納日常生活的柔和與鬆弛。"
+      ],
+      "articleTitle": "在濃淡之間，構築空間的秩序",
+      "articleKind": "provided-text"
     },
     {
       "id": "original-04",
@@ -375,112 +396,118 @@
       "location": "台北市士林區",
       "area": "17坪",
       "cover": {
-        "src": "assets/projects/original-04/01.jpg",
+        "src": "assets/images/projects/original-04/01.jpg",
         "alt": "士林 SC Residence — 空間照片 01",
         "source": "https://static.wixstatic.com/media/d8b0f9_6bbf250582c84016aafaa7f68f947132~mv2.jpg"
       },
       "images": [
         {
-          "src": "assets/projects/original-04/01.jpg",
+          "src": "assets/images/projects/original-04/01.jpg",
           "alt": "士林 SC Residence — 空間照片 01",
           "source": "https://static.wixstatic.com/media/d8b0f9_6bbf250582c84016aafaa7f68f947132~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-04/02.jpg",
+          "src": "assets/images/projects/original-04/02.jpg",
           "alt": "士林 SC Residence — 空間照片 02",
           "source": "https://static.wixstatic.com/media/d8b0f9_fdfa3854af1f44cb83b85ba43cfc1656~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-04/03.jpg",
+          "src": "assets/images/projects/original-04/03.jpg",
           "alt": "士林 SC Residence — 空間照片 03",
           "source": "https://static.wixstatic.com/media/d8b0f9_5e162d837e24471b9b77146f13c4abb7~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-04/04.jpg",
+          "src": "assets/images/projects/original-04/04.jpg",
           "alt": "士林 SC Residence — 空間照片 04",
           "source": "https://static.wixstatic.com/media/d8b0f9_7c26959bebc8400db0eb79bf1ce71416~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-04/05.jpg",
+          "src": "assets/images/projects/original-04/05.jpg",
           "alt": "士林 SC Residence — 空間照片 05",
           "source": "https://static.wixstatic.com/media/d8b0f9_4272d8aac88142889fba1f2f231faddb~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-04/06.jpg",
+          "src": "assets/images/projects/original-04/06.jpg",
           "alt": "士林 SC Residence — 空間照片 06",
           "source": "https://static.wixstatic.com/media/d8b0f9_f84a3264b1534478ba3cdd02e0ed6c16~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-04/07.jpg",
+          "src": "assets/images/projects/original-04/07.jpg",
           "alt": "士林 SC Residence — 空間照片 07",
           "source": "https://static.wixstatic.com/media/d8b0f9_b8b16674db8540d1b49f8979d81d58a2~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-04/08.jpg",
+          "src": "assets/images/projects/original-04/08.jpg",
           "alt": "士林 SC Residence — 空間照片 08",
           "source": "https://static.wixstatic.com/media/d8b0f9_c23e1b7ac9ee4cd3886bcf00c1b5b754~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-04/09.jpg",
+          "src": "assets/images/projects/original-04/09.jpg",
           "alt": "士林 SC Residence — 空間照片 09",
           "source": "https://static.wixstatic.com/media/d8b0f9_5917581b094842b18af6781cedf5626f~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-04/10.jpg",
+          "src": "assets/images/projects/original-04/10.jpg",
           "alt": "士林 SC Residence — 空間照片 10",
           "source": "https://static.wixstatic.com/media/d8b0f9_b7d561cf2f05490eb66a48bd2c4397e7~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-04/11.jpg",
+          "src": "assets/images/projects/original-04/11.jpg",
           "alt": "士林 SC Residence — 空間照片 11",
           "source": "https://static.wixstatic.com/media/d8b0f9_e3f71e2592f24fad8baa026f53098864~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-04/12.jpg",
+          "src": "assets/images/projects/original-04/12.jpg",
           "alt": "士林 SC Residence — 空間照片 12",
           "source": "https://static.wixstatic.com/media/d8b0f9_634877074e044d808b4c1ce76bfffeaa~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-04/13.jpg",
+          "src": "assets/images/projects/original-04/13.jpg",
           "alt": "士林 SC Residence — 空間照片 13",
           "source": "https://static.wixstatic.com/media/d8b0f9_7b520bf7935647db8aee5338c316d6ef~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-04/14.jpg",
+          "src": "assets/images/projects/original-04/14.jpg",
           "alt": "士林 SC Residence — 空間照片 14",
           "source": "https://static.wixstatic.com/media/d8b0f9_d91a2fce80cd4b73bf4c683c77bd4bc1~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-04/15.jpg",
+          "src": "assets/images/projects/original-04/15.jpg",
           "alt": "士林 SC Residence — 空間照片 15",
           "source": "https://static.wixstatic.com/media/d8b0f9_118f45a9030c4ab7a456a11bb027a083~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-04/16.jpg",
+          "src": "assets/images/projects/original-04/16.jpg",
           "alt": "士林 SC Residence — 空間照片 16",
           "source": "https://static.wixstatic.com/media/d8b0f9_eea888d050ec4574aa7af1905baa93d5~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-04/17.jpg",
+          "src": "assets/images/projects/original-04/17.jpg",
           "alt": "士林 SC Residence — 空間照片 17",
           "source": "https://static.wixstatic.com/media/d8b0f9_7f32b2a129a04f31be1a523493367908~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-04/18.jpg",
+          "src": "assets/images/projects/original-04/18.jpg",
           "alt": "士林 SC Residence — 空間照片 18",
           "source": "https://static.wixstatic.com/media/d8b0f9_916eae6dfc2e4a5c9871ff91d2d297f0~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-04/19.jpg",
+          "src": "assets/images/projects/original-04/19.jpg",
           "alt": "士林 SC Residence — 空間照片 19",
           "source": "https://static.wixstatic.com/media/d8b0f9_5837dad042dc452487eb142811686abf~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-04/20.jpg",
+          "src": "assets/images/projects/original-04/20.jpg",
           "alt": "士林 SC Residence — 空間照片 20",
           "source": "https://static.wixstatic.com/media/d8b0f9_eebc34d648524af4ae219a092fc94f9f~mv2.jpg"
         }
-      ]
+      ],
+      "article": [
+        "這間住宅以家人共處為核心，透過次臥調整，重新串連休息、用餐、料理與閱讀的區域，同時改善採光與通行。",
+        "曲面天花處理交錯樑體，胡桃木、不鏽鋼及洞石帶來不同質地；收納與房門融入牆面，使空間維持安靜、簡潔的表情。"
+      ],
+      "articleTitle": "設計理念摘要",
+      "articleKind": "summary"
     },
     {
       "id": "original-05",
@@ -493,187 +520,193 @@
       "location": "台北市",
       "area": "37坪",
       "cover": {
-        "src": "assets/projects/original-05/01.jpg",
+        "src": "assets/images/projects/original-05/01.jpg",
         "alt": "天母朱宅 — 空間照片 01",
         "source": "https://static.wixstatic.com/media/d8b0f9_4d8ee7629e324149876805fb7d609d30~mv2.jpg"
       },
       "images": [
         {
-          "src": "assets/projects/original-05/01.jpg",
+          "src": "assets/images/projects/original-05/01.jpg",
           "alt": "天母朱宅 — 空間照片 01",
           "source": "https://static.wixstatic.com/media/d8b0f9_4d8ee7629e324149876805fb7d609d30~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-05/02.jpg",
+          "src": "assets/images/projects/original-05/02.jpg",
           "alt": "天母朱宅 — 空間照片 02",
           "source": "https://static.wixstatic.com/media/d8b0f9_d36de226fd0a4828b354644eb100c6f3~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-05/03.jpg",
+          "src": "assets/images/projects/original-05/03.jpg",
           "alt": "天母朱宅 — 空間照片 03",
           "source": "https://static.wixstatic.com/media/d8b0f9_64fcb885d2ad475084d0b96200f35d7b~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-05/04.jpg",
+          "src": "assets/images/projects/original-05/04.jpg",
           "alt": "天母朱宅 — 空間照片 04",
           "source": "https://static.wixstatic.com/media/d8b0f9_95f73574fcbe44f4aa7f0d44ba43ccaf~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-05/05.jpg",
+          "src": "assets/images/projects/original-05/05.jpg",
           "alt": "天母朱宅 — 空間照片 05",
           "source": "https://static.wixstatic.com/media/d8b0f9_37fc448e21e54df9bd98323401ead9bc~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-05/06.jpg",
+          "src": "assets/images/projects/original-05/06.jpg",
           "alt": "天母朱宅 — 空間照片 06",
           "source": "https://static.wixstatic.com/media/d8b0f9_2a983d07043d486393c3cf957a8e0821~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-05/07.jpg",
+          "src": "assets/images/projects/original-05/07.jpg",
           "alt": "天母朱宅 — 空間照片 07",
           "source": "https://static.wixstatic.com/media/d8b0f9_4ed4bd597546435f81a4d4d647113840~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-05/08.jpg",
+          "src": "assets/images/projects/original-05/08.jpg",
           "alt": "天母朱宅 — 空間照片 08",
           "source": "https://static.wixstatic.com/media/d8b0f9_d91a968e4b51447c9eda438bb255a403~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-05/09.jpg",
+          "src": "assets/images/projects/original-05/09.jpg",
           "alt": "天母朱宅 — 空間照片 09",
           "source": "https://static.wixstatic.com/media/d8b0f9_a163517c043b4515b5dc56a983c4f2ee~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-05/10.jpg",
+          "src": "assets/images/projects/original-05/10.jpg",
           "alt": "天母朱宅 — 空間照片 10",
           "source": "https://static.wixstatic.com/media/d8b0f9_6580db04323a40999ca4cee001b6022c~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-05/11.jpg",
+          "src": "assets/images/projects/original-05/11.jpg",
           "alt": "天母朱宅 — 空間照片 11",
           "source": "https://static.wixstatic.com/media/d8b0f9_6a387114e3234e6c89d1164a74782b35~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-05/12.jpg",
+          "src": "assets/images/projects/original-05/12.jpg",
           "alt": "天母朱宅 — 空間照片 12",
           "source": "https://static.wixstatic.com/media/d8b0f9_84c3c437afb341b4bcef53ad1f360ddb~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-05/13.jpg",
+          "src": "assets/images/projects/original-05/13.jpg",
           "alt": "天母朱宅 — 空間照片 13",
           "source": "https://static.wixstatic.com/media/d8b0f9_22d36567eb9d4b9cbfe724120520076a~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-05/14.jpg",
+          "src": "assets/images/projects/original-05/14.jpg",
           "alt": "天母朱宅 — 空間照片 14",
           "source": "https://static.wixstatic.com/media/d8b0f9_792192ef9d994a469c24ae11b418841e~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-05/15.jpg",
+          "src": "assets/images/projects/original-05/15.jpg",
           "alt": "天母朱宅 — 空間照片 15",
           "source": "https://static.wixstatic.com/media/d8b0f9_5fa31c96b97141a2a78b42cfe716af3e~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-05/16.jpg",
+          "src": "assets/images/projects/original-05/16.jpg",
           "alt": "天母朱宅 — 空間照片 16",
           "source": "https://static.wixstatic.com/media/d8b0f9_c27cff91598f428882e3b4105986aaa7~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-05/17.jpg",
+          "src": "assets/images/projects/original-05/17.jpg",
           "alt": "天母朱宅 — 空間照片 17",
           "source": "https://static.wixstatic.com/media/d8b0f9_7785292bb9b64d728d5ee4a1c4525159~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-05/18.jpg",
+          "src": "assets/images/projects/original-05/18.jpg",
           "alt": "天母朱宅 — 空間照片 18",
           "source": "https://static.wixstatic.com/media/d8b0f9_7a02504706b3400da317fba1b9717725~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-05/19.jpg",
+          "src": "assets/images/projects/original-05/19.jpg",
           "alt": "天母朱宅 — 空間照片 19",
           "source": "https://static.wixstatic.com/media/d8b0f9_5b10afe28f2942a991f8838e5a91243b~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-05/20.jpg",
+          "src": "assets/images/projects/original-05/20.jpg",
           "alt": "天母朱宅 — 空間照片 20",
           "source": "https://static.wixstatic.com/media/d8b0f9_a93d2a2df5594727857ca639c31e00df~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-05/21.jpg",
+          "src": "assets/images/projects/original-05/21.jpg",
           "alt": "天母朱宅 — 空間照片 21",
           "source": "https://static.wixstatic.com/media/d8b0f9_7bb1def53e084d7cac5c6cf13205e61f~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-05/22.jpg",
+          "src": "assets/images/projects/original-05/22.jpg",
           "alt": "天母朱宅 — 空間照片 22",
           "source": "https://static.wixstatic.com/media/d8b0f9_734edf526d424a7aa167bed139988067~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-05/23.jpg",
+          "src": "assets/images/projects/original-05/23.jpg",
           "alt": "天母朱宅 — 空間照片 23",
           "source": "https://static.wixstatic.com/media/d8b0f9_2e1fdada89ef48ef91f4e563817d0f83~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-05/24.jpg",
+          "src": "assets/images/projects/original-05/24.jpg",
           "alt": "天母朱宅 — 空間照片 24",
           "source": "https://static.wixstatic.com/media/d8b0f9_57d2d32d656b40dbae4b7791b4161d46~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-05/25.jpg",
+          "src": "assets/images/projects/original-05/25.jpg",
           "alt": "天母朱宅 — 空間照片 25",
           "source": "https://static.wixstatic.com/media/d8b0f9_f662f65e452f468a9dd17032e37c79fb~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-05/26.jpg",
+          "src": "assets/images/projects/original-05/26.jpg",
           "alt": "天母朱宅 — 空間照片 26",
           "source": "https://static.wixstatic.com/media/d8b0f9_aeaa16fd474e43d8a0b697d711337d7e~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-05/27.jpg",
+          "src": "assets/images/projects/original-05/27.jpg",
           "alt": "天母朱宅 — 空間照片 27",
           "source": "https://static.wixstatic.com/media/d8b0f9_c1b465e4d81942919282c67aec28efa0~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-05/28.jpg",
+          "src": "assets/images/projects/original-05/28.jpg",
           "alt": "天母朱宅 — 空間照片 28",
           "source": "https://static.wixstatic.com/media/d8b0f9_ced303c98e904e0dba49d3460b970d3b~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-05/29.jpg",
+          "src": "assets/images/projects/original-05/29.jpg",
           "alt": "天母朱宅 — 空間照片 29",
           "source": "https://static.wixstatic.com/media/d8b0f9_a129fc667b9c479180fbc32f72c3fc3a~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-05/30.jpg",
+          "src": "assets/images/projects/original-05/30.jpg",
           "alt": "天母朱宅 — 空間照片 30",
           "source": "https://static.wixstatic.com/media/d8b0f9_19418c441a2e42d79132f88e70c5b5bf~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-05/31.jpg",
+          "src": "assets/images/projects/original-05/31.jpg",
           "alt": "天母朱宅 — 空間照片 31",
           "source": "https://static.wixstatic.com/media/d8b0f9_6d22c5b532224fd5bf66686ae088ee55~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-05/32.jpg",
+          "src": "assets/images/projects/original-05/32.jpg",
           "alt": "天母朱宅 — 空間照片 32",
           "source": "https://static.wixstatic.com/media/d8b0f9_4be35016cb4d4592b064fdf9783515f6~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-05/33.jpg",
+          "src": "assets/images/projects/original-05/33.jpg",
           "alt": "天母朱宅 — 空間照片 33",
           "source": "https://static.wixstatic.com/media/d8b0f9_019f8d1a4a004295a32ac04ed21303b6~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-05/34.jpg",
+          "src": "assets/images/projects/original-05/34.jpg",
           "alt": "天母朱宅 — 空間照片 34",
           "source": "https://static.wixstatic.com/media/d8b0f9_667cd8a66698422d9951f63b4055d4c8~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-05/35.jpg",
+          "src": "assets/images/projects/original-05/35.jpg",
           "alt": "天母朱宅 — 空間照片 35",
           "source": "https://static.wixstatic.com/media/d8b0f9_8034a0cc3f494379849dfbe55fe708de~mv2.jpg"
         }
-      ]
+      ],
+      "article": [
+        "中古屋原有的低樑與中央餐廳，成為格局重整的重點。四房調整為三房後，搭配開放廚房，讓客餐廚共享採光與通風。",
+        "天花以圓弧處理樑位，淺色表面和材質紋理隨光線產生層次，讓柔和的曲線兼顧實際生活需求。"
+      ],
+      "articleTitle": "設計理念摘要",
+      "articleKind": "summary"
     },
     {
       "id": "original-06",
@@ -686,97 +719,103 @@
       "location": "台北市",
       "area": "34坪",
       "cover": {
-        "src": "assets/projects/original-06/01.jpg",
+        "src": "assets/images/projects/original-06/01.jpg",
         "alt": "仁愛 Residence — 空間照片 01",
         "source": "https://static.wixstatic.com/media/d8b0f9_4db7dae10a904e128b6e8e8d4423043a~mv2.jpg"
       },
       "images": [
         {
-          "src": "assets/projects/original-06/01.jpg",
+          "src": "assets/images/projects/original-06/01.jpg",
           "alt": "仁愛 Residence — 空間照片 01",
           "source": "https://static.wixstatic.com/media/d8b0f9_4db7dae10a904e128b6e8e8d4423043a~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-06/02.jpg",
+          "src": "assets/images/projects/original-06/02.jpg",
           "alt": "仁愛 Residence — 空間照片 02",
           "source": "https://static.wixstatic.com/media/d8b0f9_e6eea06182c94933917e6894c4cf7fd5~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-06/03.jpg",
+          "src": "assets/images/projects/original-06/03.jpg",
           "alt": "仁愛 Residence — 空間照片 03",
           "source": "https://static.wixstatic.com/media/d8b0f9_d138dd4dd07e4b8ea272c68cfb376937~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-06/04.jpg",
+          "src": "assets/images/projects/original-06/04.jpg",
           "alt": "仁愛 Residence — 空間照片 04",
           "source": "https://static.wixstatic.com/media/d8b0f9_ff8caa030b9741698dd84c9a835d51b4~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-06/05.jpg",
+          "src": "assets/images/projects/original-06/05.jpg",
           "alt": "仁愛 Residence — 空間照片 05",
           "source": "https://static.wixstatic.com/media/d8b0f9_1592505f08e148039deb22df789a5376~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-06/06.jpg",
+          "src": "assets/images/projects/original-06/06.jpg",
           "alt": "仁愛 Residence — 空間照片 06",
           "source": "https://static.wixstatic.com/media/d8b0f9_037afe7eb5cf44648a6bbd1996b5e125~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-06/07.jpg",
+          "src": "assets/images/projects/original-06/07.jpg",
           "alt": "仁愛 Residence — 空間照片 07",
           "source": "https://static.wixstatic.com/media/d8b0f9_7bfaeb52c1244784967c6b1cffb9620d~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-06/08.jpg",
+          "src": "assets/images/projects/original-06/08.jpg",
           "alt": "仁愛 Residence — 空間照片 08",
           "source": "https://static.wixstatic.com/media/d8b0f9_258d8ed979754642ad276afd7e60ddf5~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-06/09.jpg",
+          "src": "assets/images/projects/original-06/09.jpg",
           "alt": "仁愛 Residence — 空間照片 09",
           "source": "https://static.wixstatic.com/media/d8b0f9_4f689935129a4e14bcf931992b16be08~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-06/10.jpg",
+          "src": "assets/images/projects/original-06/10.jpg",
           "alt": "仁愛 Residence — 空間照片 10",
           "source": "https://static.wixstatic.com/media/d8b0f9_a33e8723f27241878251c79606f8e9ad~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-06/11.jpg",
+          "src": "assets/images/projects/original-06/11.jpg",
           "alt": "仁愛 Residence — 空間照片 11",
           "source": "https://static.wixstatic.com/media/d8b0f9_0e9cff3d755e4a409776e2d313ef6774~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-06/12.jpg",
+          "src": "assets/images/projects/original-06/12.jpg",
           "alt": "仁愛 Residence — 空間照片 12",
           "source": "https://static.wixstatic.com/media/d8b0f9_f4c10bd7d2814fc5973b2b5d78fc124e~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-06/13.jpg",
+          "src": "assets/images/projects/original-06/13.jpg",
           "alt": "仁愛 Residence — 空間照片 13",
           "source": "https://static.wixstatic.com/media/d8b0f9_a931bc6ce5604ce98118385aeb358222~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-06/14.jpg",
+          "src": "assets/images/projects/original-06/14.jpg",
           "alt": "仁愛 Residence — 空間照片 14",
           "source": "https://static.wixstatic.com/media/d8b0f9_661658cbbc6e458680851257d8d78a2c~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-06/15.jpg",
+          "src": "assets/images/projects/original-06/15.jpg",
           "alt": "仁愛 Residence — 空間照片 15",
           "source": "https://static.wixstatic.com/media/d8b0f9_1ea546174e6e4be392ddf0b0917f348b~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-06/16.jpg",
+          "src": "assets/images/projects/original-06/16.jpg",
           "alt": "仁愛 Residence — 空間照片 16",
           "source": "https://static.wixstatic.com/media/d8b0f9_75d6ed365bb742fd82e26c25afbdf026~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-06/17.jpg",
+          "src": "assets/images/projects/original-06/17.jpg",
           "alt": "仁愛 Residence — 空間照片 17",
           "source": "https://static.wixstatic.com/media/d8b0f9_3abac489d3b44afebfa6e3de457ed847~mv2.jpg"
         }
-      ]
+      ],
+      "article": [
+        "透過隔間微調，餐桌移到沙發後方，改善餐區與主要通道互相干擾的問題。各區保有清楚用途，也藉線條與材質彼此連結。",
+        "白色、淺灰與木色形成明亮而溫暖的基調，量體的堆疊和局部鏤空則帶出空間深度。"
+      ],
+      "articleTitle": "設計理念摘要",
+      "articleKind": "summary"
     },
     {
       "id": "original-07",
@@ -789,107 +828,113 @@
       "location": "中山區，台北市",
       "area": "21坪",
       "cover": {
-        "src": "assets/projects/original-07/01.jpg",
+        "src": "assets/images/projects/original-07/01.jpg",
         "alt": "中山私宅 — 空間照片 01",
         "source": "https://static.wixstatic.com/media/d8b0f9_43df488d1fdf4ef2bbf3f3c1ba8199bd~mv2.jpg"
       },
       "images": [
         {
-          "src": "assets/projects/original-07/01.jpg",
+          "src": "assets/images/projects/original-07/01.jpg",
           "alt": "中山私宅 — 空間照片 01",
           "source": "https://static.wixstatic.com/media/d8b0f9_43df488d1fdf4ef2bbf3f3c1ba8199bd~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-07/02.jpg",
+          "src": "assets/images/projects/original-07/02.jpg",
           "alt": "中山私宅 — 空間照片 02",
           "source": "https://static.wixstatic.com/media/d8b0f9_a9d6690bbfac4c48a97304e60c0d63f1~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-07/03.jpg",
+          "src": "assets/images/projects/original-07/03.jpg",
           "alt": "中山私宅 — 空間照片 03",
           "source": "https://static.wixstatic.com/media/d8b0f9_118645f9a13d478b9a35acefa3b227a9~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-07/04.jpg",
+          "src": "assets/images/projects/original-07/04.jpg",
           "alt": "中山私宅 — 空間照片 04",
           "source": "https://static.wixstatic.com/media/d8b0f9_522e0b7644154a6d98bf3f55839afb66~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-07/05.jpg",
+          "src": "assets/images/projects/original-07/05.jpg",
           "alt": "中山私宅 — 空間照片 05",
           "source": "https://static.wixstatic.com/media/d8b0f9_af7e0eb0fbbd42db99f29ac2d443bc43~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-07/06.jpg",
+          "src": "assets/images/projects/original-07/06.jpg",
           "alt": "中山私宅 — 空間照片 06",
           "source": "https://static.wixstatic.com/media/d8b0f9_4cead4b760174bcbbebed88704f55064~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-07/07.jpg",
+          "src": "assets/images/projects/original-07/07.jpg",
           "alt": "中山私宅 — 空間照片 07",
           "source": "https://static.wixstatic.com/media/d8b0f9_6f31672b11524e35a218b17142c341b7~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-07/08.jpg",
+          "src": "assets/images/projects/original-07/08.jpg",
           "alt": "中山私宅 — 空間照片 08",
           "source": "https://static.wixstatic.com/media/d8b0f9_fd5687a91b0a453483b83a60387e5c38~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-07/09.jpg",
+          "src": "assets/images/projects/original-07/09.jpg",
           "alt": "中山私宅 — 空間照片 09",
           "source": "https://static.wixstatic.com/media/d8b0f9_97528cb555774b57839755ae73ff7649~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-07/10.jpg",
+          "src": "assets/images/projects/original-07/10.jpg",
           "alt": "中山私宅 — 空間照片 10",
           "source": "https://static.wixstatic.com/media/d8b0f9_ac17026b2d0a47008a9bfde1b6fae017~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-07/11.jpg",
+          "src": "assets/images/projects/original-07/11.jpg",
           "alt": "中山私宅 — 空間照片 11",
           "source": "https://static.wixstatic.com/media/d8b0f9_cef33e35674b435da7c6f731b71b3189~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-07/12.jpg",
+          "src": "assets/images/projects/original-07/12.jpg",
           "alt": "中山私宅 — 空間照片 12",
           "source": "https://static.wixstatic.com/media/d8b0f9_5953ffc209e7421495804f96664868e2~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-07/13.jpg",
+          "src": "assets/images/projects/original-07/13.jpg",
           "alt": "中山私宅 — 空間照片 13",
           "source": "https://static.wixstatic.com/media/d8b0f9_73b135132c7a4d1497fe7ee06792abb6~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-07/14.jpg",
+          "src": "assets/images/projects/original-07/14.jpg",
           "alt": "中山私宅 — 空間照片 14",
           "source": "https://static.wixstatic.com/media/d8b0f9_ba115dc3fd86421d8652be754abb599c~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-07/15.jpg",
+          "src": "assets/images/projects/original-07/15.jpg",
           "alt": "中山私宅 — 空間照片 15",
           "source": "https://static.wixstatic.com/media/d8b0f9_53e2f1a809b345e4b83ff63620023c5b~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-07/16.jpg",
+          "src": "assets/images/projects/original-07/16.jpg",
           "alt": "中山私宅 — 空間照片 16",
           "source": "https://static.wixstatic.com/media/d8b0f9_6015be7c79ce4ba0aaa2ceac088d7250~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-07/17.jpg",
+          "src": "assets/images/projects/original-07/17.jpg",
           "alt": "中山私宅 — 空間照片 17",
           "source": "https://static.wixstatic.com/media/d8b0f9_ff0a4242c5664ebe9255226c37ab64fe~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-07/18.jpg",
+          "src": "assets/images/projects/original-07/18.jpg",
           "alt": "中山私宅 — 空間照片 18",
           "source": "https://static.wixstatic.com/media/d8b0f9_b24a308d42544476a3e446388a901260~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-07/19.jpg",
+          "src": "assets/images/projects/original-07/19.jpg",
           "alt": "中山私宅 — 空間照片 19",
           "source": "https://static.wixstatic.com/media/d8b0f9_39280434aa5146ae8bd2f478a65b4b1f~mv2.jpg"
         }
-      ]
+      ],
+      "article": [
+        "設計重新分配入口與公共區域，把餐廚移向窗邊並與客廳串接，改善原本玄關狹窄、餐廳偏暗的情況。",
+        "牆面與天花的曲線引導行走方向，節制的色彩和材料讓光影更突出，在商圈環境裡營造安定的返家感受。"
+      ],
+      "articleTitle": "設計理念摘要",
+      "articleKind": "summary"
     },
     {
       "id": "original-08",
@@ -902,127 +947,133 @@
       "location": "基隆市",
       "area": "40坪",
       "cover": {
-        "src": "assets/projects/original-08/01.jpg",
+        "src": "assets/images/projects/original-08/01.jpg",
         "alt": "Residence H — 空間照片 01",
         "source": "https://static.wixstatic.com/media/d8b0f9_8737ec03a251425bb8dbb99ddaeadb6d~mv2.jpg"
       },
       "images": [
         {
-          "src": "assets/projects/original-08/01.jpg",
+          "src": "assets/images/projects/original-08/01.jpg",
           "alt": "Residence H — 空間照片 01",
           "source": "https://static.wixstatic.com/media/d8b0f9_8737ec03a251425bb8dbb99ddaeadb6d~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-08/02.jpg",
+          "src": "assets/images/projects/original-08/02.jpg",
           "alt": "Residence H — 空間照片 02",
           "source": "https://static.wixstatic.com/media/d8b0f9_4e46dca5fbb047c69ae3b50a648891af~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-08/03.jpg",
+          "src": "assets/images/projects/original-08/03.jpg",
           "alt": "Residence H — 空間照片 03",
           "source": "https://static.wixstatic.com/media/d8b0f9_71ae2d395e7048eda85692065e548d5d~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-08/04.jpg",
+          "src": "assets/images/projects/original-08/04.jpg",
           "alt": "Residence H — 空間照片 04",
           "source": "https://static.wixstatic.com/media/d8b0f9_8a35e46ded9448adb8190b5f18f8795c~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-08/05.jpg",
+          "src": "assets/images/projects/original-08/05.jpg",
           "alt": "Residence H — 空間照片 05",
           "source": "https://static.wixstatic.com/media/d8b0f9_2f39dfae2c2748edb952ca2328464478~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-08/06.jpg",
+          "src": "assets/images/projects/original-08/06.jpg",
           "alt": "Residence H — 空間照片 06",
           "source": "https://static.wixstatic.com/media/d8b0f9_e93a5d775d204610b57c8bdf23e87330~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-08/07.jpg",
+          "src": "assets/images/projects/original-08/07.jpg",
           "alt": "Residence H — 空間照片 07",
           "source": "https://static.wixstatic.com/media/d8b0f9_1ef94076e20f4296a6011b1da0f85cc7~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-08/08.jpg",
+          "src": "assets/images/projects/original-08/08.jpg",
           "alt": "Residence H — 空間照片 08",
           "source": "https://static.wixstatic.com/media/d8b0f9_33d392a166034b9cb2dc57ecdbb93a97~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-08/09.jpg",
+          "src": "assets/images/projects/original-08/09.jpg",
           "alt": "Residence H — 空間照片 09",
           "source": "https://static.wixstatic.com/media/d8b0f9_3b38fe9044e54b3f9c6ebd72e774363d~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-08/10.jpg",
+          "src": "assets/images/projects/original-08/10.jpg",
           "alt": "Residence H — 空間照片 10",
           "source": "https://static.wixstatic.com/media/d8b0f9_601c1041627b4ceca5df6b325be1817e~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-08/11.jpg",
+          "src": "assets/images/projects/original-08/11.jpg",
           "alt": "Residence H — 空間照片 11",
           "source": "https://static.wixstatic.com/media/d8b0f9_74553eb0447e4fbab1bcfe1f810f29d1~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-08/12.jpg",
+          "src": "assets/images/projects/original-08/12.jpg",
           "alt": "Residence H — 空間照片 12",
           "source": "https://static.wixstatic.com/media/d8b0f9_821ef2707bb14143b58995a8a22d085b~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-08/13.jpg",
+          "src": "assets/images/projects/original-08/13.jpg",
           "alt": "Residence H — 空間照片 13",
           "source": "https://static.wixstatic.com/media/d8b0f9_838c86a7b8b7485ea35c673242016dc7~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-08/14.jpg",
+          "src": "assets/images/projects/original-08/14.jpg",
           "alt": "Residence H — 空間照片 14",
           "source": "https://static.wixstatic.com/media/d8b0f9_2588c4ce89024740bd9d217a21d52950~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-08/15.jpg",
+          "src": "assets/images/projects/original-08/15.jpg",
           "alt": "Residence H — 空間照片 15",
           "source": "https://static.wixstatic.com/media/d8b0f9_8a3dcd9c782f4039acf5cab980f3b0eb~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-08/16.jpg",
+          "src": "assets/images/projects/original-08/16.jpg",
           "alt": "Residence H — 空間照片 16",
           "source": "https://static.wixstatic.com/media/d8b0f9_f4e5a6323c9e4d34926d757de621218a~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-08/17.jpg",
+          "src": "assets/images/projects/original-08/17.jpg",
           "alt": "Residence H — 空間照片 17",
           "source": "https://static.wixstatic.com/media/d8b0f9_68f452d73f3f43fa819d74df010883d6~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-08/18.jpg",
+          "src": "assets/images/projects/original-08/18.jpg",
           "alt": "Residence H — 空間照片 18",
           "source": "https://static.wixstatic.com/media/d8b0f9_f780611b46d348808cdfbe77fdefcd28~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-08/19.jpg",
+          "src": "assets/images/projects/original-08/19.jpg",
           "alt": "Residence H — 空間照片 19",
           "source": "https://static.wixstatic.com/media/d8b0f9_1146fdd338464ebea629ccce72768aed~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-08/20.jpg",
+          "src": "assets/images/projects/original-08/20.jpg",
           "alt": "Residence H — 空間照片 20",
           "source": "https://static.wixstatic.com/media/d8b0f9_690cdee64b014f199cfa2eee50dd6aca~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-08/21.jpg",
+          "src": "assets/images/projects/original-08/21.jpg",
           "alt": "Residence H — 空間照片 21",
           "source": "https://static.wixstatic.com/media/d8b0f9_8863ad8def164c3ea5840b620774d166~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-08/22.jpg",
+          "src": "assets/images/projects/original-08/22.jpg",
           "alt": "Residence H — 空間照片 22",
           "source": "https://static.wixstatic.com/media/d8b0f9_176230824c504035b0d8299aaae6cfb2~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-08/23.jpg",
+          "src": "assets/images/projects/original-08/23.jpg",
           "alt": "Residence H — 空間照片 23",
           "source": "https://static.wixstatic.com/media/d8b0f9_969aa5a2037947328f72458b31820a8d~mv2.jpg"
         }
-      ]
+      ],
+      "article": [
+        "格局調整讓餐廳向橫向延伸，並以整合餐櫃、隱藏房門的牆面整理視覺。玄關木櫃和儲藏空間集中處理日常收納。",
+        "主臥把更衣與浴室串成可循環的動線，以配合夫妻不同作息；書房玻璃門與暖色木作則維持全室的通透和舒適。"
+      ],
+      "articleTitle": "設計理念摘要",
+      "articleKind": "summary"
     },
     {
       "id": "original-09",
@@ -1035,77 +1086,83 @@
       "location": "永和，新北市",
       "area": "30坪",
       "cover": {
-        "src": "assets/projects/original-09/01.jpg",
+        "src": "assets/images/projects/original-09/01.jpg",
         "alt": "永和李宅 — 空間照片 01",
         "source": "https://static.wixstatic.com/media/d8b0f9_8e69a5c8113c40c5ae25f2b5471e9d9d~mv2.jpg"
       },
       "images": [
         {
-          "src": "assets/projects/original-09/01.jpg",
+          "src": "assets/images/projects/original-09/01.jpg",
           "alt": "永和李宅 — 空間照片 01",
           "source": "https://static.wixstatic.com/media/d8b0f9_8e69a5c8113c40c5ae25f2b5471e9d9d~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-09/02.jpg",
+          "src": "assets/images/projects/original-09/02.jpg",
           "alt": "永和李宅 — 空間照片 02",
           "source": "https://static.wixstatic.com/media/d8b0f9_9cd2c7d206ce43839865c57a13fc1659~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-09/03.jpg",
+          "src": "assets/images/projects/original-09/03.jpg",
           "alt": "永和李宅 — 空間照片 03",
           "source": "https://static.wixstatic.com/media/d8b0f9_2fbbe898283a431a82012a943e2340ae~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-09/04.jpg",
+          "src": "assets/images/projects/original-09/04.jpg",
           "alt": "永和李宅 — 空間照片 04",
           "source": "https://static.wixstatic.com/media/d8b0f9_53bff94dff5a4b5c97636029ebd98c2b~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-09/05.jpg",
+          "src": "assets/images/projects/original-09/05.jpg",
           "alt": "永和李宅 — 空間照片 05",
           "source": "https://static.wixstatic.com/media/d8b0f9_a3a121fa87b04c2a9f21b2b75c574ea9~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-09/06.jpg",
+          "src": "assets/images/projects/original-09/06.jpg",
           "alt": "永和李宅 — 空間照片 06",
           "source": "https://static.wixstatic.com/media/d8b0f9_b08324fa828e41f9a968b691c3469e3c~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-09/07.jpg",
+          "src": "assets/images/projects/original-09/07.jpg",
           "alt": "永和李宅 — 空間照片 07",
           "source": "https://static.wixstatic.com/media/d8b0f9_6b7725b1929f49258502b17689a67805~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-09/08.jpg",
+          "src": "assets/images/projects/original-09/08.jpg",
           "alt": "永和李宅 — 空間照片 08",
           "source": "https://static.wixstatic.com/media/d8b0f9_6da3eb93544f4ff39772b11a81056a1f~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-09/09.jpg",
+          "src": "assets/images/projects/original-09/09.jpg",
           "alt": "永和李宅 — 空間照片 09",
           "source": "https://static.wixstatic.com/media/d8b0f9_9289f32a59f648418be83557861e5bc5~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-09/10.jpg",
+          "src": "assets/images/projects/original-09/10.jpg",
           "alt": "永和李宅 — 空間照片 10",
           "source": "https://static.wixstatic.com/media/d8b0f9_909dd77f388849349ff6f81ab559d1b0~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-09/11.jpg",
+          "src": "assets/images/projects/original-09/11.jpg",
           "alt": "永和李宅 — 空間照片 11",
           "source": "https://static.wixstatic.com/media/d8b0f9_809e8cdde98f4d11821d41c2c448519e~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-09/12.jpg",
+          "src": "assets/images/projects/original-09/12.jpg",
           "alt": "永和李宅 — 空間照片 12",
           "source": "https://static.wixstatic.com/media/d8b0f9_25406234a7bd4d3c8b34bfd1662f7b0a~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-09/13.jpg",
+          "src": "assets/images/projects/original-09/13.jpg",
           "alt": "永和李宅 — 空間照片 13",
           "source": "https://static.wixstatic.com/media/d8b0f9_11abf8bb0db74f27880538bf94e8cbf8~mv2.jpg"
         }
-      ]
+      ],
+      "article": [
+        "為回應屋主的生活經歷與審美，住宅結合東西方元素，透過深色木作、石紋及自然光調整各區的關係。",
+        "格局由三房改為二房，公共區域改成 L 形，減少狹長通道與零碎空間，並在客廳後方加入閱讀角落，增加家中的互動可能。"
+      ],
+      "articleTitle": "設計理念摘要",
+      "articleKind": "summary"
     },
     {
       "id": "original-10",
@@ -1118,117 +1175,123 @@
       "location": "大安區，Taipei",
       "area": "31坪",
       "cover": {
-        "src": "assets/projects/original-10/01.jpg",
+        "src": "assets/images/projects/original-10/01.jpg",
         "alt": "耕曦陳宅 — 空間照片 01",
         "source": "https://static.wixstatic.com/media/d8b0f9_020fac8400de448f9fe3e7da074e0fc8~mv2.jpg"
       },
       "images": [
         {
-          "src": "assets/projects/original-10/01.jpg",
+          "src": "assets/images/projects/original-10/01.jpg",
           "alt": "耕曦陳宅 — 空間照片 01",
           "source": "https://static.wixstatic.com/media/d8b0f9_020fac8400de448f9fe3e7da074e0fc8~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-10/02.jpg",
+          "src": "assets/images/projects/original-10/02.jpg",
           "alt": "耕曦陳宅 — 空間照片 02",
           "source": "https://static.wixstatic.com/media/d8b0f9_2864519f3b8e4da9bf6fd1814520ddb8~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-10/03.jpg",
+          "src": "assets/images/projects/original-10/03.jpg",
           "alt": "耕曦陳宅 — 空間照片 03",
           "source": "https://static.wixstatic.com/media/d8b0f9_772e229fe97a40bab05e00867e4c776a~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-10/04.jpg",
+          "src": "assets/images/projects/original-10/04.jpg",
           "alt": "耕曦陳宅 — 空間照片 04",
           "source": "https://static.wixstatic.com/media/d8b0f9_302f821e54d24df594ddb460710cdfa0~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-10/05.jpg",
+          "src": "assets/images/projects/original-10/05.jpg",
           "alt": "耕曦陳宅 — 空間照片 05",
           "source": "https://static.wixstatic.com/media/d8b0f9_790000ec5a8545c78e7e64ff3e4096af~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-10/06.jpg",
+          "src": "assets/images/projects/original-10/06.jpg",
           "alt": "耕曦陳宅 — 空間照片 06",
           "source": "https://static.wixstatic.com/media/d8b0f9_9e6a57c2bf2346e58b96b848ccc8b384~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-10/07.jpg",
+          "src": "assets/images/projects/original-10/07.jpg",
           "alt": "耕曦陳宅 — 空間照片 07",
           "source": "https://static.wixstatic.com/media/d8b0f9_f27db484ae15472899a6e7e3618c4b79~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-10/08.jpg",
+          "src": "assets/images/projects/original-10/08.jpg",
           "alt": "耕曦陳宅 — 空間照片 08",
           "source": "https://static.wixstatic.com/media/d8b0f9_2f636e14d22b4dd991e8bd7a1d09c7f7~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-10/09.jpg",
+          "src": "assets/images/projects/original-10/09.jpg",
           "alt": "耕曦陳宅 — 空間照片 09",
           "source": "https://static.wixstatic.com/media/d8b0f9_7a617e6136c14f35983f750cf8750a1a~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-10/10.jpg",
+          "src": "assets/images/projects/original-10/10.jpg",
           "alt": "耕曦陳宅 — 空間照片 10",
           "source": "https://static.wixstatic.com/media/d8b0f9_dfa434e0112d4532bff4614362188910~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-10/11.jpg",
+          "src": "assets/images/projects/original-10/11.jpg",
           "alt": "耕曦陳宅 — 空間照片 11",
           "source": "https://static.wixstatic.com/media/d8b0f9_d5058020233c47c896f9c275d0fa6b54~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-10/12.jpg",
+          "src": "assets/images/projects/original-10/12.jpg",
           "alt": "耕曦陳宅 — 空間照片 12",
           "source": "https://static.wixstatic.com/media/d8b0f9_7b809cc2facf450183b2d57b85aab2db~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-10/13.jpg",
+          "src": "assets/images/projects/original-10/13.jpg",
           "alt": "耕曦陳宅 — 空間照片 13",
           "source": "https://static.wixstatic.com/media/d8b0f9_51b04fb509814b98bba2aa98a96d5d3b~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-10/14.jpg",
+          "src": "assets/images/projects/original-10/14.jpg",
           "alt": "耕曦陳宅 — 空間照片 14",
           "source": "https://static.wixstatic.com/media/d8b0f9_b8ab290401d14f9b82cabe8cc295b83d~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-10/15.jpg",
+          "src": "assets/images/projects/original-10/15.jpg",
           "alt": "耕曦陳宅 — 空間照片 15",
           "source": "https://static.wixstatic.com/media/d8b0f9_3e9854bc1a2e4556a5c5a5c2b05ccb60~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-10/16.jpg",
+          "src": "assets/images/projects/original-10/16.jpg",
           "alt": "耕曦陳宅 — 空間照片 16",
           "source": "https://static.wixstatic.com/media/d8b0f9_b27e99e37a04479f8a284bed62ee0779~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-10/17.jpg",
+          "src": "assets/images/projects/original-10/17.jpg",
           "alt": "耕曦陳宅 — 空間照片 17",
           "source": "https://static.wixstatic.com/media/d8b0f9_bef2cf9b24c44a749430866d04c5907b~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-10/18.jpg",
+          "src": "assets/images/projects/original-10/18.jpg",
           "alt": "耕曦陳宅 — 空間照片 18",
           "source": "https://static.wixstatic.com/media/d8b0f9_33a3b244c7bb400da9d86179ba9f519b~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-10/19.jpg",
+          "src": "assets/images/projects/original-10/19.jpg",
           "alt": "耕曦陳宅 — 空間照片 19",
           "source": "https://static.wixstatic.com/media/d8b0f9_5318bbaf74e94c449047e207af516778~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-10/20.jpg",
+          "src": "assets/images/projects/original-10/20.jpg",
           "alt": "耕曦陳宅 — 空間照片 20",
           "source": "https://static.wixstatic.com/media/d8b0f9_99df18e288f64576a48c429ae2999144~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-10/21.jpg",
+          "src": "assets/images/projects/original-10/21.jpg",
           "alt": "耕曦陳宅 — 空間照片 21",
           "source": "https://static.wixstatic.com/media/d8b0f9_0bb16b10de3244148d06f46018f87922~mv2.jpg"
         }
-      ]
+      ],
+      "article": [
+        "這個四口之家把共同活動放在規劃中心：開放餐廚、連通孩子房與書房，並用活動門保留獨立使用的彈性。",
+        "靠窗的連續動線讓日光深入室內。不同灰階搭配塗料與木地板，再以暖木色窗邊廊道平衡整體氛圍。"
+      ],
+      "articleTitle": "設計理念摘要",
+      "articleKind": "summary"
     },
     {
       "id": "original-11",
@@ -1239,17 +1302,21 @@
       "sourceStatus": "source-unavailable",
       "wide": false,
       "cover": {
-        "src": "assets/projects/original-11/01.jpg",
+        "src": "assets/images/projects/original-11/01.jpg",
         "alt": "新莊S宅 — 空間照片 01",
         "source": "https://static.wixstatic.com/media/d8b0f9_7f9df2f8130448edbef6f092e32d849b~mv2.jpg"
       },
       "images": [
         {
-          "src": "assets/projects/original-11/01.jpg",
+          "src": "assets/images/projects/original-11/01.jpg",
           "alt": "新莊S宅 — 空間照片 01",
           "source": "https://static.wixstatic.com/media/d8b0f9_7f9df2f8130448edbef6f092e32d849b~mv2.jpg"
         }
-      ]
+      ],
+      "article": [],
+      "articleTitle": "作品文章",
+      "articleKind": "unavailable",
+      "articleNotice": "原站作品頁目前無法開啟，設計文章待補。"
     },
     {
       "id": "original-12",
@@ -1262,102 +1329,108 @@
       "location": "中山區，台北市",
       "area": "14.5坪",
       "cover": {
-        "src": "assets/projects/original-12/01.jpg",
+        "src": "assets/images/projects/original-12/01.jpg",
         "alt": "璞園陳宅 — 空間照片 01",
         "source": "https://static.wixstatic.com/media/d8b0f9_ab88a768a34044e0a19d56fcb433e917~mv2.jpg"
       },
       "images": [
         {
-          "src": "assets/projects/original-12/01.jpg",
+          "src": "assets/images/projects/original-12/01.jpg",
           "alt": "璞園陳宅 — 空間照片 01",
           "source": "https://static.wixstatic.com/media/d8b0f9_ab88a768a34044e0a19d56fcb433e917~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-12/02.jpg",
+          "src": "assets/images/projects/original-12/02.jpg",
           "alt": "璞園陳宅 — 空間照片 02",
           "source": "https://static.wixstatic.com/media/d8b0f9_640162dcb04b400191aba8f8b65cdbcb~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-12/03.jpg",
+          "src": "assets/images/projects/original-12/03.jpg",
           "alt": "璞園陳宅 — 空間照片 03",
           "source": "https://static.wixstatic.com/media/d8b0f9_ca01ed8e35154a129a7ed57a1d72d69e~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-12/04.jpg",
+          "src": "assets/images/projects/original-12/04.jpg",
           "alt": "璞園陳宅 — 空間照片 04",
           "source": "https://static.wixstatic.com/media/d8b0f9_44fa4e9eb4084d618d7b815151c29de0~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-12/05.jpg",
+          "src": "assets/images/projects/original-12/05.jpg",
           "alt": "璞園陳宅 — 空間照片 05",
           "source": "https://static.wixstatic.com/media/d8b0f9_de1dcc4994ac4ecd9dcd6320f02156e5~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-12/06.jpg",
+          "src": "assets/images/projects/original-12/06.jpg",
           "alt": "璞園陳宅 — 空間照片 06",
           "source": "https://static.wixstatic.com/media/d8b0f9_3108fbcef9ae46b3b0a8fc1e9b7406b3~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-12/07.jpg",
+          "src": "assets/images/projects/original-12/07.jpg",
           "alt": "璞園陳宅 — 空間照片 07",
           "source": "https://static.wixstatic.com/media/d8b0f9_6a9c68246ab5455d8d2f0dfdf48c5f2f~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-12/08.jpg",
+          "src": "assets/images/projects/original-12/08.jpg",
           "alt": "璞園陳宅 — 空間照片 08",
           "source": "https://static.wixstatic.com/media/d8b0f9_52be59823c7a490686d9f8d7ee073a7e~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-12/09.jpg",
+          "src": "assets/images/projects/original-12/09.jpg",
           "alt": "璞園陳宅 — 空間照片 09",
           "source": "https://static.wixstatic.com/media/d8b0f9_dfcc105662334ce48ddb8017e2a8a078~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-12/10.jpg",
+          "src": "assets/images/projects/original-12/10.jpg",
           "alt": "璞園陳宅 — 空間照片 10",
           "source": "https://static.wixstatic.com/media/d8b0f9_5b23b0834931417dbcb38a92ff8a9aca~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-12/11.jpg",
+          "src": "assets/images/projects/original-12/11.jpg",
           "alt": "璞園陳宅 — 空間照片 11",
           "source": "https://static.wixstatic.com/media/d8b0f9_54b921ed3eea4778a58c0e0f5c48f0c9~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-12/12.jpg",
+          "src": "assets/images/projects/original-12/12.jpg",
           "alt": "璞園陳宅 — 空間照片 12",
           "source": "https://static.wixstatic.com/media/d8b0f9_9b89692d5368471289fffb7ea41709a3~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-12/13.jpg",
+          "src": "assets/images/projects/original-12/13.jpg",
           "alt": "璞園陳宅 — 空間照片 13",
           "source": "https://static.wixstatic.com/media/d8b0f9_b9c1ee9226574a539f38b7cf0b764dd8~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-12/14.jpg",
+          "src": "assets/images/projects/original-12/14.jpg",
           "alt": "璞園陳宅 — 空間照片 14",
           "source": "https://static.wixstatic.com/media/d8b0f9_ca964149f13c4177b47e58c2827c860e~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-12/15.jpg",
+          "src": "assets/images/projects/original-12/15.jpg",
           "alt": "璞園陳宅 — 空間照片 15",
           "source": "https://static.wixstatic.com/media/d8b0f9_bcdb9473965442e396eef980338c21c6~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-12/16.jpg",
+          "src": "assets/images/projects/original-12/16.jpg",
           "alt": "璞園陳宅 — 空間照片 16",
           "source": "https://static.wixstatic.com/media/d8b0f9_1c06ce06838840bdbba7565cf07e5730~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-12/17.jpg",
+          "src": "assets/images/projects/original-12/17.jpg",
           "alt": "璞園陳宅 — 空間照片 17",
           "source": "https://static.wixstatic.com/media/d8b0f9_431aeb62dfd04cc3ab12ea616f2a19b4~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-12/18.jpg",
+          "src": "assets/images/projects/original-12/18.jpg",
           "alt": "璞園陳宅 — 空間照片 18",
           "source": "https://static.wixstatic.com/media/d8b0f9_4984fa175b184caaa4347271937ee3cb~mv2.jpg"
         }
-      ]
+      ],
+      "article": [
+        "住宅為需要高度專注工作的屋主提供休息空間，以黑白灰搭配大面積木牆，將電器、收納與門片整理進一致的立面。",
+        "局部格局調整改善房間比例，樑體則成為視覺元素。多種照明和智慧控制，讓影音、空調與窗簾可配合不同作息調整。"
+      ],
+      "articleTitle": "設計理念摘要",
+      "articleKind": "summary"
     },
     {
       "id": "original-13",
@@ -1370,142 +1443,148 @@
       "location": "板橋，New Taipei City",
       "area": "41坪",
       "cover": {
-        "src": "assets/projects/original-13/01.jpg",
+        "src": "assets/images/projects/original-13/01.jpg",
         "alt": "Bathing in Sunshine 板橋陳宅 — 空間照片 01",
         "source": "https://static.wixstatic.com/media/d8b0f9_b40e880fe4474ceebbb28b2facce7b0a~mv2_d_3000_1964_s_2.jpg"
       },
       "images": [
         {
-          "src": "assets/projects/original-13/01.jpg",
+          "src": "assets/images/projects/original-13/01.jpg",
           "alt": "Bathing in Sunshine 板橋陳宅 — 空間照片 01",
           "source": "https://static.wixstatic.com/media/d8b0f9_b40e880fe4474ceebbb28b2facce7b0a~mv2_d_3000_1964_s_2.jpg"
         },
         {
-          "src": "assets/projects/original-13/02.jpg",
+          "src": "assets/images/projects/original-13/02.jpg",
           "alt": "Bathing in Sunshine 板橋陳宅 — 空間照片 02",
           "source": "https://static.wixstatic.com/media/d8b0f9_0d4f356d085648438bb11177dea79ec1~mv2_d_3000_2272_s_2.jpg"
         },
         {
-          "src": "assets/projects/original-13/03.jpg",
+          "src": "assets/images/projects/original-13/03.jpg",
           "alt": "Bathing in Sunshine 板橋陳宅 — 空間照片 03",
           "source": "https://static.wixstatic.com/media/d8b0f9_5829a82d9faa47ada499c5047ff16a64~mv2_d_3000_2058_s_2.jpg"
         },
         {
-          "src": "assets/projects/original-13/04.jpg",
+          "src": "assets/images/projects/original-13/04.jpg",
           "alt": "Bathing in Sunshine 板橋陳宅 — 空間照片 04",
           "source": "https://static.wixstatic.com/media/d8b0f9_00a28698139649399f6aeec514205fbb~mv2_d_3000_1450_s_2.jpg"
         },
         {
-          "src": "assets/projects/original-13/05.jpg",
+          "src": "assets/images/projects/original-13/05.jpg",
           "alt": "Bathing in Sunshine 板橋陳宅 — 空間照片 05",
           "source": "https://static.wixstatic.com/media/d8b0f9_cbc17b0c03f146ec85981a1fdca31db8~mv2_d_3000_1677_s_2.jpg"
         },
         {
-          "src": "assets/projects/original-13/06.jpg",
+          "src": "assets/images/projects/original-13/06.jpg",
           "alt": "Bathing in Sunshine 板橋陳宅 — 空間照片 06",
           "source": "https://static.wixstatic.com/media/d8b0f9_843070e69ccb47a4aede74ecd4800982~mv2_d_3000_2083_s_2.jpg"
         },
         {
-          "src": "assets/projects/original-13/07.jpg",
+          "src": "assets/images/projects/original-13/07.jpg",
           "alt": "Bathing in Sunshine 板橋陳宅 — 空間照片 07",
           "source": "https://static.wixstatic.com/media/d8b0f9_d18748f5664045cf8d78c522fd3fe458~mv2_d_3000_1948_s_2.jpg"
         },
         {
-          "src": "assets/projects/original-13/08.jpg",
+          "src": "assets/images/projects/original-13/08.jpg",
           "alt": "Bathing in Sunshine 板橋陳宅 — 空間照片 08",
           "source": "https://static.wixstatic.com/media/d8b0f9_4ff76b7506304fde9b9dc8c4d7503665~mv2_d_3000_1882_s_2.jpg"
         },
         {
-          "src": "assets/projects/original-13/09.jpg",
+          "src": "assets/images/projects/original-13/09.jpg",
           "alt": "Bathing in Sunshine 板橋陳宅 — 空間照片 09",
           "source": "https://static.wixstatic.com/media/d8b0f9_ab0ae039cdfd4d4b8cdf7f4788cefc49~mv2_d_3000_1962_s_2.jpg"
         },
         {
-          "src": "assets/projects/original-13/10.jpg",
+          "src": "assets/images/projects/original-13/10.jpg",
           "alt": "Bathing in Sunshine 板橋陳宅 — 空間照片 10",
           "source": "https://static.wixstatic.com/media/d8b0f9_da93fd6a717d41049527c2e9032f77a7~mv2_d_1919_3000_s_2.jpg"
         },
         {
-          "src": "assets/projects/original-13/11.jpg",
+          "src": "assets/images/projects/original-13/11.jpg",
           "alt": "Bathing in Sunshine 板橋陳宅 — 空間照片 11",
           "source": "https://static.wixstatic.com/media/d8b0f9_8863a07aa6a84197a6b26ae3400ee217~mv2_d_2093_3000_s_2.jpg"
         },
         {
-          "src": "assets/projects/original-13/12.jpg",
+          "src": "assets/images/projects/original-13/12.jpg",
           "alt": "Bathing in Sunshine 板橋陳宅 — 空間照片 12",
           "source": "https://static.wixstatic.com/media/d8b0f9_491fb3b77a024096a66522dc4387db49~mv2_d_2138_3000_s_2.jpg"
         },
         {
-          "src": "assets/projects/original-13/13.jpg",
+          "src": "assets/images/projects/original-13/13.jpg",
           "alt": "Bathing in Sunshine 板橋陳宅 — 空間照片 13",
           "source": "https://static.wixstatic.com/media/d8b0f9_4f28aaae59914a08904d96c5964e258d~mv2_d_3000_1985_s_2.jpg"
         },
         {
-          "src": "assets/projects/original-13/14.jpg",
+          "src": "assets/images/projects/original-13/14.jpg",
           "alt": "Bathing in Sunshine 板橋陳宅 — 空間照片 14",
           "source": "https://static.wixstatic.com/media/d8b0f9_df0b231acc6d4aba8019bd666836f3b1~mv2_d_3000_1927_s_2.jpg"
         },
         {
-          "src": "assets/projects/original-13/15.jpg",
+          "src": "assets/images/projects/original-13/15.jpg",
           "alt": "Bathing in Sunshine 板橋陳宅 — 空間照片 15",
           "source": "https://static.wixstatic.com/media/d8b0f9_dab86cb74d094f29a90236ce73c3a8bc~mv2_d_3000_2264_s_2.jpg"
         },
         {
-          "src": "assets/projects/original-13/16.jpg",
+          "src": "assets/images/projects/original-13/16.jpg",
           "alt": "Bathing in Sunshine 板橋陳宅 — 空間照片 16",
           "source": "https://static.wixstatic.com/media/d8b0f9_768f184068cd4a78a9360358fe3edf6d~mv2_d_2027_3000_s_2.jpg"
         },
         {
-          "src": "assets/projects/original-13/17.jpg",
+          "src": "assets/images/projects/original-13/17.jpg",
           "alt": "Bathing in Sunshine 板橋陳宅 — 空間照片 17",
           "source": "https://static.wixstatic.com/media/d8b0f9_912aab41f2c6480caf977d98eafb57e2~mv2_d_1990_3000_s_2.jpg"
         },
         {
-          "src": "assets/projects/original-13/18.jpg",
+          "src": "assets/images/projects/original-13/18.jpg",
           "alt": "Bathing in Sunshine 板橋陳宅 — 空間照片 18",
           "source": "https://static.wixstatic.com/media/d8b0f9_8117c0a2399844a5a7e36da814a3bcd0~mv2_d_3000_1982_s_2.jpg"
         },
         {
-          "src": "assets/projects/original-13/19.jpg",
+          "src": "assets/images/projects/original-13/19.jpg",
           "alt": "Bathing in Sunshine 板橋陳宅 — 空間照片 19",
           "source": "https://static.wixstatic.com/media/d8b0f9_878a6d684c00405ba9bc87e1c8f00dd8~mv2_d_3000_2026_s_2.jpg"
         },
         {
-          "src": "assets/projects/original-13/20.jpg",
+          "src": "assets/images/projects/original-13/20.jpg",
           "alt": "Bathing in Sunshine 板橋陳宅 — 空間照片 20",
           "source": "https://static.wixstatic.com/media/d8b0f9_9f1597d5604f4bb1bd748869cd42f17e~mv2_d_2100_3000_s_2.jpg"
         },
         {
-          "src": "assets/projects/original-13/21.jpg",
+          "src": "assets/images/projects/original-13/21.jpg",
           "alt": "Bathing in Sunshine 板橋陳宅 — 空間照片 21",
           "source": "https://static.wixstatic.com/media/d8b0f9_4314c939d35d40609661f45faabbe028~mv2_d_3000_2077_s_2.jpg"
         },
         {
-          "src": "assets/projects/original-13/22.jpg",
+          "src": "assets/images/projects/original-13/22.jpg",
           "alt": "Bathing in Sunshine 板橋陳宅 — 空間照片 22",
           "source": "https://static.wixstatic.com/media/d8b0f9_dc90402dcba84e9595785eb6c8634967~mv2_d_1995_3000_s_2.jpg"
         },
         {
-          "src": "assets/projects/original-13/23.jpg",
+          "src": "assets/images/projects/original-13/23.jpg",
           "alt": "Bathing in Sunshine 板橋陳宅 — 空間照片 23",
           "source": "https://static.wixstatic.com/media/d8b0f9_370ca4b0aef342849b048e8694fd8e3c~mv2_d_2153_3000_s_2.jpg"
         },
         {
-          "src": "assets/projects/original-13/24.jpg",
+          "src": "assets/images/projects/original-13/24.jpg",
           "alt": "Bathing in Sunshine 板橋陳宅 — 空間照片 24",
           "source": "https://static.wixstatic.com/media/d8b0f9_8e87cfc9086f40428f3ecb46b82dfeda~mv2_d_3000_1947_s_2.jpg"
         },
         {
-          "src": "assets/projects/original-13/25.jpg",
+          "src": "assets/images/projects/original-13/25.jpg",
           "alt": "Bathing in Sunshine 板橋陳宅 — 空間照片 25",
           "source": "https://static.wixstatic.com/media/d8b0f9_2a729c69e34644fda007818fef65f84a~mv2_d_2001_3000_s_2.jpg"
         },
         {
-          "src": "assets/projects/original-13/26.jpg",
+          "src": "assets/images/projects/original-13/26.jpg",
           "alt": "Bathing in Sunshine 板橋陳宅 — 空間照片 26",
           "source": "https://static.wixstatic.com/media/d8b0f9_5513b7f91d0f439bb7f566e460bf4a0d~mv2_d_2060_3000_s_2.jpg"
         }
-      ]
+      ],
+      "article": [
+        "住宅以充足日光為主要特色，利用灰白、木色與石材紋理建立簡潔的基調。",
+        "設計將零碎牆面與收納一併整合，並整理連接公共和私人區域的走道，讓空間表現同時回應居住習慣。"
+      ],
+      "articleTitle": "設計理念摘要",
+      "articleKind": "summary"
     },
     {
       "id": "original-14",
@@ -1518,57 +1597,61 @@
       "location": "林口",
       "area": "36坪",
       "cover": {
-        "src": "assets/projects/original-14/01.png",
+        "src": "assets/images/projects/original-14/01.png",
         "alt": "林口Z宅 — 空間照片 01",
         "source": "https://static.wixstatic.com/media/d8b0f9_ee0cf659c53a43738db6767164cd64a1~mv2.png"
       },
       "images": [
         {
-          "src": "assets/projects/original-14/01.png",
+          "src": "assets/images/projects/original-14/01.png",
           "alt": "林口Z宅 — 空間照片 01",
           "source": "https://static.wixstatic.com/media/d8b0f9_ee0cf659c53a43738db6767164cd64a1~mv2.png"
         },
         {
-          "src": "assets/projects/original-14/02.png",
+          "src": "assets/images/projects/original-14/02.png",
           "alt": "林口Z宅 — 空間照片 02",
           "source": "https://static.wixstatic.com/media/d8b0f9_c09e6636a383495f8ebba16e652c045b~mv2.png"
         },
         {
-          "src": "assets/projects/original-14/03.png",
+          "src": "assets/images/projects/original-14/03.png",
           "alt": "林口Z宅 — 空間照片 03",
           "source": "https://static.wixstatic.com/media/d8b0f9_b858574bbab340338f601a48beff3cc8~mv2.png"
         },
         {
-          "src": "assets/projects/original-14/04.png",
+          "src": "assets/images/projects/original-14/04.png",
           "alt": "林口Z宅 — 空間照片 04",
           "source": "https://static.wixstatic.com/media/d8b0f9_78e55817ee5949fab5b7b67c7ed8e300~mv2.png"
         },
         {
-          "src": "assets/projects/original-14/05.jpg",
+          "src": "assets/images/projects/original-14/05.jpg",
           "alt": "林口Z宅 — 空間照片 05",
           "source": "https://static.wixstatic.com/media/d8b0f9_1cb38c42379f4dedb96b42967afb6ad6~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-14/06.png",
+          "src": "assets/images/projects/original-14/06.png",
           "alt": "林口Z宅 — 空間照片 06",
           "source": "https://static.wixstatic.com/media/d8b0f9_2b29ceda1750438fa333b82b68e5d965~mv2.png"
         },
         {
-          "src": "assets/projects/original-14/07.jpg",
+          "src": "assets/images/projects/original-14/07.jpg",
           "alt": "林口Z宅 — 空間照片 07",
           "source": "https://static.wixstatic.com/media/d8b0f9_416324617da846b79a32221512337732~mv2.jpg"
         },
         {
-          "src": "assets/projects/original-14/08.png",
+          "src": "assets/images/projects/original-14/08.png",
           "alt": "林口Z宅 — 空間照片 08",
           "source": "https://static.wixstatic.com/media/d8b0f9_e06b62539964426085bd3f5189014b11~mv2.png"
         },
         {
-          "src": "assets/projects/original-14/09.png",
+          "src": "assets/images/projects/original-14/09.png",
           "alt": "林口Z宅 — 空間照片 09",
           "source": "https://static.wixstatic.com/media/d8b0f9_eac5ea45313941e5bb59d2eac10273e3~mv2.png"
         }
-      ]
+      ],
+      "article": [],
+      "articleTitle": "作品文章",
+      "articleKind": "unavailable",
+      "articleNotice": "目前取得的原站頁面僅列專案資料，未附設計文章。"
     },
     {
       "id": "original-15",
@@ -1581,72 +1664,78 @@
       "location": "南港區，Taipei",
       "area": "17坪",
       "cover": {
-        "src": "assets/projects/original-15/01.jpg",
+        "src": "assets/images/projects/original-15/01.jpg",
         "alt": "Concrete Minimalism — 空間照片 01",
         "source": "https://static.wixstatic.com/media/d8b0f9_d3d9adb11a164eef86a79158b3dd12ea~mv2_d_4000_3000_s_4_2.jpg"
       },
       "images": [
         {
-          "src": "assets/projects/original-15/01.jpg",
+          "src": "assets/images/projects/original-15/01.jpg",
           "alt": "Concrete Minimalism — 空間照片 01",
           "source": "https://static.wixstatic.com/media/d8b0f9_d3d9adb11a164eef86a79158b3dd12ea~mv2_d_4000_3000_s_4_2.jpg"
         },
         {
-          "src": "assets/projects/original-15/02.jpg",
+          "src": "assets/images/projects/original-15/02.jpg",
           "alt": "Concrete Minimalism — 空間照片 02",
           "source": "https://static.wixstatic.com/media/d8b0f9_052a6f74ab734901a3667cd0fada29e5~mv2_d_4000_3000_s_4_2.jpg"
         },
         {
-          "src": "assets/projects/original-15/03.jpg",
+          "src": "assets/images/projects/original-15/03.jpg",
           "alt": "Concrete Minimalism — 空間照片 03",
           "source": "https://static.wixstatic.com/media/d8b0f9_f87bc09b8759477c98d0818d4e418dc8~mv2_d_3000_4000_s_4_2.jpg"
         },
         {
-          "src": "assets/projects/original-15/04.jpg",
+          "src": "assets/images/projects/original-15/04.jpg",
           "alt": "Concrete Minimalism — 空間照片 04",
           "source": "https://static.wixstatic.com/media/d8b0f9_111ffbbed4b74a14b581b169c6fb2280~mv2_d_4000_3000_s_4_2.jpg"
         },
         {
-          "src": "assets/projects/original-15/05.jpg",
+          "src": "assets/images/projects/original-15/05.jpg",
           "alt": "Concrete Minimalism — 空間照片 05",
           "source": "https://static.wixstatic.com/media/d8b0f9_8156c5c0dcb748468ed85dbe8d5f9e84~mv2_d_1700_1275_s_2.jpg"
         },
         {
-          "src": "assets/projects/original-15/06.jpg",
+          "src": "assets/images/projects/original-15/06.jpg",
           "alt": "Concrete Minimalism — 空間照片 06",
           "source": "https://static.wixstatic.com/media/d8b0f9_e14f25c5038e45af9ce2f7b5b693bdc3~mv2_d_4000_3000_s_4_2.jpg"
         },
         {
-          "src": "assets/projects/original-15/07.jpg",
+          "src": "assets/images/projects/original-15/07.jpg",
           "alt": "Concrete Minimalism — 空間照片 07",
           "source": "https://static.wixstatic.com/media/d8b0f9_30e971d38ddb434594f1b63fe7ab5774~mv2_d_4000_3000_s_4_2.jpg"
         },
         {
-          "src": "assets/projects/original-15/08.jpg",
+          "src": "assets/images/projects/original-15/08.jpg",
           "alt": "Concrete Minimalism — 空間照片 08",
           "source": "https://static.wixstatic.com/media/d8b0f9_28f2de72099041a99fbd69625d08d362~mv2_d_4000_3000_s_4_2.jpg"
         },
         {
-          "src": "assets/projects/original-15/09.jpg",
+          "src": "assets/images/projects/original-15/09.jpg",
           "alt": "Concrete Minimalism — 空間照片 09",
           "source": "https://static.wixstatic.com/media/d8b0f9_8d5073f449c94c4fa14cca91a153ba9e~mv2_d_3000_4000_s_4_2.jpg"
         },
         {
-          "src": "assets/projects/original-15/10.jpg",
+          "src": "assets/images/projects/original-15/10.jpg",
           "alt": "Concrete Minimalism — 空間照片 10",
           "source": "https://static.wixstatic.com/media/d8b0f9_aca8d53f36804947b93e36a4c9504fed~mv2_d_3000_4000_s_4_2.jpg"
         },
         {
-          "src": "assets/projects/original-15/11.jpg",
+          "src": "assets/images/projects/original-15/11.jpg",
           "alt": "Concrete Minimalism — 空間照片 11",
           "source": "https://static.wixstatic.com/media/d8b0f9_b436cbac1c104972a76fb2fca3b0d8ae~mv2_d_3000_4000_s_4_2.jpg"
         },
         {
-          "src": "assets/projects/original-15/12.jpg",
+          "src": "assets/images/projects/original-15/12.jpg",
           "alt": "Concrete Minimalism — 空間照片 12",
           "source": "https://static.wixstatic.com/media/d8b0f9_945b3c9d36b84df58e9dabbd6e23d824~mv2_d_4000_3000_s_4_2.jpg"
         }
-      ]
+      ],
+      "article": [
+        "針對小坪數住宅入口直接面向廚房的配置，設計採用可活動的玻璃與鐵件隔屏，使區域界線能依使用情境改變。",
+        "灰色牆面從電視區延伸到玄關，搭配懸吊木質收納、中島及黃銅燈具，以不同明暗與材質帶出沉穩而溫暖的層次。"
+      ],
+      "articleTitle": "設計理念摘要",
+      "articleKind": "summary"
     }
   ]
 }

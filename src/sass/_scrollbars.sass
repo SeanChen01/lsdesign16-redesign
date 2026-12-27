@@ -1,0 +1,51 @@
+// 全站原生 scrollbar 配色；觸控裝置的常駐提示使用下方共用元件。
+:root
+  --scroll-track: #e5e5e5
+  --scroll-thumb: #999999
+*
+  scrollbar-width: thin
+  scrollbar-color: var(--scroll-thumb) var(--scroll-track)
+  &::-webkit-scrollbar
+    width: 8px
+    height: 8px
+  &::-webkit-scrollbar-track
+    background: var(--scroll-track)
+  &::-webkit-scrollbar-thumb
+    background: var(--scroll-thumb)
+    border: 2px solid var(--scroll-track)
+    border-radius: 20px
+
+// 常駐視覺軌道獨立於內容，避免平板自動隱藏原生 scrollbar。
+.scroll-shell
+  position: relative
+  min-width: 0
+  min-height: 0
+  overflow: hidden
+  > .scroll-area
+    height: 100%
+    min-height: 0
+    overflow-y: auto
+    scrollbar-width: none
+    &::-webkit-scrollbar
+      display: none
+  > .scroll-indicator
+    position: absolute
+    top: 16px
+    right: 10px
+    bottom: 16px
+    width: 6px
+    border-radius: 20px
+    background: var(--scroll-track)
+    pointer-events: none
+    opacity: 0
+  &.is-scrollable > .scroll-indicator
+    opacity: 1
+.scroll-indicator-thumb
+  position: absolute
+  top: 0
+  left: 0
+  width: 100%
+  height: var(--scroll-thumb-size, 32px)
+  transform: translateY(var(--scroll-thumb-offset, 0px))
+  border-radius: inherit
+  background: var(--scroll-thumb)
