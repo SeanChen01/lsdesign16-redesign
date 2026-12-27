@@ -3,10 +3,34 @@ const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matc
 const heroSwiper = new Swiper('.hero-swiper', {
   loop: true, speed: reducedMotion ? 0 : 1000, effect: 'fade',
   fadeEffect: { crossFade: true },
+  autoplay: reducedMotion ? false : { delay: 5000, disableOnInteraction: false, pauseOnMouseEnter: true, waitForTransition: false },
   keyboard: { enabled: true, onlyInViewport: true },
   a11y: { enabled: true, prevSlideMessage: '上一張照片', nextSlideMessage: '下一張照片', slideLabelMessage: '第 {{index}} 張，共 {{slidesLength}} 張' },
   pagination: { el: '.hero-pagination', type: 'fraction', formatFractionCurrent: n => String(n).padStart(2, '0'), formatFractionTotal: n => String(n).padStart(2, '0') },
   navigation: { prevEl: '.hero-prev', nextEl: '.hero-next' }
+});
+const autoplayButton = document.querySelector('.hero-autoplay');
+function syncAutoplayButton() {
+  const running = heroSwiper.autoplay.running;
+  autoplayButton.setAttribute('aria-label', running ? '暫停自動輪播' : '開始自動輪播');
+  autoplayButton.querySelector('span').textContent = running ? 'Ⅱ' : '▷';
+}
+autoplayButton.addEventListener('click', () => {
+  if (heroSwiper.autoplay.running) heroSwiper.autoplay.stop();
+  else heroSwiper.autoplay.start();
+  syncAutoplayButton();
+});
+heroSwiper.on('autoplayStart autoplayStop', syncAutoplayButton);
+syncAutoplayButton();
+const backToTop = document.querySelector('.back-to-top');
+function updateBackToTop() {
+  backToTop.hidden = window.scrollY < 400;
+}
+window.addEventListener('scroll', updateBackToTop, { passive: true });
+updateBackToTop();
+backToTop.addEventListener('click', () => {
+  window.scrollTo({ top: 0, behavior: reducedMotion ? 'instant' : 'smooth' });
+  document.querySelector('.header .brand').focus({ preventScroll: true });
 });
 const toggle = document.querySelector('.menu-toggle');
 const nav = document.querySelector('#navigation');

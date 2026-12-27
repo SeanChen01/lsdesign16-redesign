@@ -13,9 +13,9 @@
     gap: 15px
     padding-left: 20px
   .hero
-    margin: 0 16px
-    min-height: 560px
-    height: calc(85svh - 90px)
+    margin: 0
+    min-height: 620px
+    height: 100svh
   .section-wrap
     padding: 80px 6%
   .intro
@@ -105,12 +105,11 @@
     padding: 27px 0
     border-left: 0
   .hero
-    margin: 0 12px
-    height: calc(88svh - 80px)
-    min-height: 540px
-    max-height: 800px
+    margin: 0
+    height: 100svh
+    min-height: 600px
   .hero-copy
-    top: 23%
+    top: max(130px, 23%)
     left: 8%
   .hero h1
     font-size: 46px
@@ -141,6 +140,13 @@
     width: 33px
     height: 33px
     font-size: 16px
+  .scroll-link
+    max-width: 105px
+  .back-to-top
+    right: 18px
+    bottom: calc(18px + env(safe-area-inset-bottom))
+    width: 46px
+    height: 46px
   .hero-pagination
     font-size: 9px
     width: 54px

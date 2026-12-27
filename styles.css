@@ -86,14 +86,45 @@ button:focus-visible, a:focus-visible, summary:focus-visible, input:focus-visibl
   line-height: 1.7;
 }
 
+.back-to-top {
+  position: fixed;
+  right: 28px;
+  bottom: calc(28px + env(safe-area-inset-bottom));
+  z-index: 15;
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 50%;
+  background: var(--green);
+  color: var(--paper);
+  box-shadow: 0 4px 20px rgba(25, 32, 24, 0.18);
+  font-size: 23px;
+  transition: background 0.2s, transform 0.2s;
+}
+.back-to-top:hover {
+  background: #515b48;
+  transform: translateY(-3px);
+}
+.back-to-top[hidden] {
+  display: none;
+}
+
 .header {
   height: 108px;
   padding: 0 5.5%;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  background: var(--paper);
-  position: relative;
+  background: rgba(245, 243, 238, 0.76);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+  position: absolute;
+  inset: 0 0 auto;
+  width: 100%;
   z-index: 20;
 }
 
@@ -161,12 +192,12 @@ button:focus-visible, a:focus-visible, summary:focus-visible, input:focus-visibl
 }
 
 .hero {
-  height: min(810px, 100svh - 108px);
-  min-height: 570px;
+  height: 100svh;
+  min-height: 620px;
   position: relative;
   color: white;
   background: #6d6a5f;
-  margin: 0 24px;
+  margin: 0;
 }
 
 .hero-swiper, .hero .swiper-slide {
@@ -189,7 +220,7 @@ button:focus-visible, a:focus-visible, summary:focus-visible, input:focus-visibl
 
 .hero-copy {
   position: absolute;
-  top: 24%;
+  top: max(155px, 26%);
   left: 7%;
   z-index: 2;
   pointer-events: none;
@@ -1025,9 +1056,9 @@ footer .footer-bottom > a {
     padding-left: 20px;
   }
   .hero {
-    margin: 0 16px;
-    min-height: 560px;
-    height: calc(85svh - 90px);
+    margin: 0;
+    min-height: 620px;
+    height: 100svh;
   }
   .section-wrap {
     padding: 80px 6%;
@@ -1145,13 +1176,12 @@ footer .footer-bottom > a {
     border-left: 0;
   }
   .hero {
-    margin: 0 12px;
-    height: calc(88svh - 80px);
-    min-height: 540px;
-    max-height: 800px;
+    margin: 0;
+    height: 100svh;
+    min-height: 600px;
   }
   .hero-copy {
-    top: 23%;
+    top: max(130px, 23%);
     left: 8%;
   }
   .hero h1 {
@@ -1191,6 +1221,15 @@ footer .footer-bottom > a {
     width: 33px;
     height: 33px;
     font-size: 16px;
+  }
+  .scroll-link {
+    max-width: 105px;
+  }
+  .back-to-top {
+    right: 18px;
+    bottom: calc(18px + env(safe-area-inset-bottom));
+    width: 46px;
+    height: 46px;
   }
   .hero-pagination {
     font-size: 9px;
