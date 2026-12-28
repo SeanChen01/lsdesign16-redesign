@@ -155,7 +155,7 @@ def download():
     existing = {project.get('source'): project for project in json.loads(existing_path.read_text()).get('projects', [])} if existing_path.exists() else {}
     for project in projects:
         previous = existing.get(project['source'], {})
-        for key in ('article', 'articleTitle', 'articleKind', 'articleNotice'):
+        for key in ('article', 'articleTitle', 'articleKind', 'articleNotice', 'award'):
             if key in previous:
                 project[key] = previous[key]
     (ROOT / 'data/projects.json').write_text(json.dumps({'projects': projects}, ensure_ascii=False, indent=2) + '\n')

@@ -526,6 +526,12 @@ button:focus-visible, a:focus-visible, summary:focus-visible, input:focus-visibl
 }
 
 .project-card {
+  position: relative;
+}
+
+.project-open {
+  display: block;
+  width: 100%;
   border: 0;
   background: none;
   text-align: left;
@@ -1292,6 +1298,37 @@ footer .footer-bottom > a {
 
 #project-dialog.has-article {
   grid-template-rows: minmax(0, 1fr) 68px clamp(180px, 24svh, 260px);
+}
+
+.project-award {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: clamp(126px, 14vw, 180px);
+  pointer-events: auto;
+  z-index: 1;
+  transition: opacity 0.2s;
+}
+.project-award:hover {
+  opacity: 0.75;
+}
+.project-award img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+  transform: none !important;
+  transition: none;
+}
+
+.project-award--detail {
+  position: relative;
+  display: block;
+  top: auto;
+  right: auto;
+  width: 180px;
+  margin: 14px 0 18px;
 }
 
 @media (min-width: 1600px) {

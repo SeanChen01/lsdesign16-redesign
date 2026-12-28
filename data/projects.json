@@ -934,7 +934,12 @@
         "牆面與天花的曲線引導行走方向，節制的色彩和材料讓光影更突出，在商圈環境裡營造安定的返家感受。"
       ],
       "articleTitle": "設計理念摘要",
-      "articleKind": "summary"
+      "articleKind": "summary",
+      "award": {
+        "src": "assets/images/awards/good-design-award-2023-transparent.webp",
+        "alt": "GOOD DESIGN AWARD 2023 得獎標誌",
+        "url": "https://www.g-mark.org/en/gallery/winners/18612"
+      }
     },
     {
       "id": "original-08",

@@ -100,6 +100,20 @@ function validImage(image) {
   return image && typeof image.src === 'string' && /^assets\/[a-zA-Z0-9_./-]+\.(jpe?g|png|webp|avif)$/i.test(image.src)
     && !image.src.split('/').includes('..') && typeof image.alt === 'string';
 }
+function projectAward(award, detail = false) {
+  const badge = element(award.url ? 'a' : 'span', `project-award${detail ? ' project-award--detail' : ''}`);
+  if (award.url) {
+    badge.href = award.url;
+    badge.target = '_blank';
+    badge.rel = 'noopener noreferrer';
+    badge.setAttribute('aria-label', `${award.alt}：查看官方得獎頁（另開分頁）`);
+  }
+  const image = element('img');
+  image.src = award.src;
+  image.alt = award.alt;
+  badge.append(image);
+  return badge;
+}
 function validateProjects(data) {
   if (!data || !Array.isArray(data.projects)) throw new Error('projects 必須是陣列');
   const ids = new Set();
@@ -107,6 +121,7 @@ function validateProjects(data) {
     if (!project || typeof project.id !== 'string' || !project.id || ids.has(project.id)
       || typeof project.title !== 'string' || !project.title.trim()
       || typeof project.category !== 'string' || typeof project.description !== 'string'
+      || (project.award !== undefined && (!validImage(project.award) || (project.award.url !== undefined && (typeof project.award.url !== 'string' || !/^https:\/\/www\.g-mark\.org\//.test(project.award.url)))))
       || !validImage(project.cover) || !Array.isArray(project.images)
       || !project.images.length || !project.images.every(validImage)
       || (project.article !== undefined && (!Array.isArray(project.article) || !project.article.every(text => typeof text === 'string')))
@@ -134,6 +149,8 @@ function openProject(project) {
     return slide;
   });
   document.querySelector('#project-slides').replaceChildren(...slides);
+  document.querySelector('.project-award--detail')?.remove();
+  if (project.award) document.querySelector('#dialog-title').before(projectAward(project.award, true));
   document.querySelector('#dialog-title').textContent = project.title;
   document.querySelector('#dialog-caption').textContent = project.description;
   const article = document.querySelector('#dialog-article');
@@ -162,7 +179,8 @@ function openProject(project) {
 }
 function renderProjects(projects) {
   const cards = projects.map((project, index) => {
-    const card = element('button', `project-card${project.wide ? ' project-wide' : ''}`);
+    const wrapper = element('div', `project-card${project.wide ? ' project-wide' : ''}`);
+    const card = element('button', 'project-open');
     card.type = 'button';
     card.dataset.projectId = project.id;
     card.setAttribute('aria-haspopup', 'dialog');
@@ -175,13 +193,16 @@ function renderProjects(projects) {
     const arrow = element('span', 'image-arrow icon-arrow-up-right');
     arrow.setAttribute('aria-hidden', 'true');
     picture.append(image, arrow);
+
     const meta = element('div', 'project-meta');
     const title = element('div');
     title.append(element('span', 'project-type', project.category), element('h3', '', project.title));
     meta.append(title, element('span', 'project-number', String(index + 1).padStart(2, '0')));
     card.append(picture, meta);
     card.addEventListener('click', () => openProject(project));
-    return card;
+    wrapper.append(card);
+    if (project.award) wrapper.append(projectAward(project.award));
+    return wrapper;
   });
   projectGrid.replaceChildren(...cards);
   projectStatus.textContent = projects.length ? '' : '作品整理中，歡迎聯絡我們了解更多。';

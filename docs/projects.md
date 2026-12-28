@@ -45,3 +45,5 @@
 林口 SH 宅使用本次提供截圖的中文文章；其他 12 個作品為原站理念摘要，並非逐字全文。新莊 S 宅來源頁失效、林口 Z 宅原頁未附文章，均標示待補，不自行編造。原始文章可直接填入 article 陣列，無需更動 HTML。
 
 匯入工具會保留以上手動編輯欄位。
+
+獲獎作品可加上 `"award": {"src": "assets/images/awards/good-design-award-2023-transparent.webp", "alt": "GOOD DESIGN AWARD 2023 得獎標誌"}`，會自動顯示在封面右上與 popup 標題上方。
