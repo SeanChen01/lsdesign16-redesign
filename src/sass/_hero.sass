@@ -11,6 +11,15 @@
 .hero .swiper-slide img
   height: 100%
   object-position: center
+  transform: scale(1)
+  transform-origin: center
+.hero .swiper-slide-active img,.hero .swiper-slide-prev img
+  animation: hero-image-zoom 6s linear both
+@keyframes hero-image-zoom
+  from
+    transform: scale(1)
+  to
+    transform: scale(1.06)
 .hero-shade
   position: absolute
   inset: 0

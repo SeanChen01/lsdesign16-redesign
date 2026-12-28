@@ -7,6 +7,7 @@ from html.parser import HTMLParser
 import json
 from pathlib import Path
 import re
+import runpy
 import sys
 import time
 import urllib.parse
@@ -136,6 +137,8 @@ def download():
 
     def save(task):
         url, path = task
+        if path.with_suffix('.webp').exists():
+            return
         if path.exists() and path.stat().st_size > 1000:
             return
         data = fetch(url)
@@ -156,6 +159,13 @@ def download():
             if key in previous:
                 project[key] = previous[key]
     (ROOT / 'data/projects.json').write_text(json.dumps({'projects': projects}, ensure_ascii=False, indent=2) + '\n')
+    runpy.run_path(str(ROOT / 'tools/optimize-images.py'))['main']()
+    # Existing optimized files were skipped during download; normalize their paths too.
+    content = (ROOT / 'data/projects.json').read_text()
+    for _, path in tasks:
+        if path.with_suffix('.webp').exists():
+            content = content.replace(str(path.relative_to(ROOT)), str(path.with_suffix('.webp').relative_to(ROOT)))
+    (ROOT / 'data/projects.json').write_text(content)
     print(f'Imported {len(projects)} projects, {len(tasks)} photos.', flush=True)
 
 

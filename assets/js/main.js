@@ -122,7 +122,12 @@ function openProject(project) {
   const slides = project.images.map((photo, index) => {
     const slide = element('div', 'swiper-slide');
     const image = element('img');
+    const setOrientation = () => {
+      image.classList.toggle('is-landscape', image.naturalWidth > image.naturalHeight);
+    };
+    image.addEventListener('load', setOrientation, { once: true });
     image.src = photo.src;
+    if (image.complete && image.naturalWidth) setOrientation();
     image.alt = photo.alt;
     image.loading = index ? 'lazy' : 'eager';
     slide.append(image);
@@ -220,6 +225,7 @@ document.querySelector('#dialog-contact').addEventListener('click', event => {
 });
 document.querySelector('#contact-form').addEventListener('submit', event => {
   event.preventDefault();
+  if (!event.currentTarget.reportValidity()) return;
   const data = new FormData(event.currentTarget);
   const body = `您好，我想諮詢空間設計。\n\n姓名：${data.get('name')}\n電話：${data.get('phone')}\n電子郵件：${data.get('email')}\n案場地點：${data.get('location') || '尚未填寫'}\n空間類型：${data.get('type')}\n設計坪數：${data.get('area') || '尚未填寫'}\n\n需求說明：\n${data.get('message') || '希望進一步討論。'}`;
   window.location.href = `mailto:Lsdesign16@gmail.com?subject=${encodeURIComponent('空間設計諮詢｜' + data.get('name'))}&body=${encodeURIComponent(body)}`;

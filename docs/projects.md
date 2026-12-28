@@ -12,10 +12,10 @@
   "category": "RESIDENTIAL / 住宅空間",
   "description": "作品介紹",
   "wide": false,
-  "cover": { "src": "assets/images/projects/new-project/cover.jpg", "alt": "作品封面說明" },
+  "cover": { "src": "assets/images/projects/new-project/cover.webp", "alt": "作品封面說明" },
   "images": [
-    { "src": "assets/images/projects/new-project/01-living.jpg", "alt": "客廳" },
-    { "src": "assets/images/projects/new-project/02-dining.jpg", "alt": "餐廳" }
+    { "src": "assets/images/projects/new-project/01-living.webp", "alt": "客廳" },
+    { "src": "assets/images/projects/new-project/02-dining.webp", "alt": "餐廳" }
   ]
 }
 ```

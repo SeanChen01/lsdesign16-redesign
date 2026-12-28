@@ -307,8 +307,22 @@ button:focus-visible, a:focus-visible, summary:focus-visible, input:focus-visibl
 .hero .swiper-slide img {
   height: 100%;
   object-position: center;
+  transform: scale(1);
+  transform-origin: center;
 }
 
+.hero .swiper-slide-active img, .hero .swiper-slide-prev img {
+  animation: hero-image-zoom 6s linear both;
+}
+
+@keyframes hero-image-zoom {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.06);
+  }
+}
 .hero-shade {
   position: absolute;
   inset: 0;
@@ -882,6 +896,17 @@ input, select, textarea {
   outline-offset: 3px;
 }
 
+#contact-form :is(input, select, textarea):focus {
+  outline: none;
+  border-bottom-color: var(--paper);
+  box-shadow: 0 1px 0 var(--paper);
+}
+
+@media (forced-colors: active) {
+  #contact-form :is(input, select, textarea):focus {
+    border-bottom: 3px solid Highlight;
+  }
+}
 input::placeholder, textarea::placeholder {
   color: #acb5a4;
   font-size: 11px;
@@ -1001,6 +1026,9 @@ dialog::backdrop {
   max-height: 100%;
   object-fit: contain;
   background: #dfddd5;
+}
+.project-swiper img.is-landscape {
+  object-fit: cover;
 }
 
 .dialog-close {
